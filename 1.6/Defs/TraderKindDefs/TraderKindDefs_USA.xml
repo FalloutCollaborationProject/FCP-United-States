@@ -100,6 +100,62 @@
                 <countRange>2~5</countRange>
             </li>
 
+            <!--__ Medicine __-->
+
+            <!-- Stimpak -->
+
+            <li Class="StockGenerator_SingleDef" MayRequire="Rick.FCP.Chems">
+                <thingDef>FCP_Chem_Stimpak</thingDef>
+                <countRange>20~50</countRange>
+            </li>
+
+            <!-- Med-X -->
+
+            <li Class="StockGenerator_SingleDef" MayRequire="Rick.FCP.Chems">
+                <thingDef>FCP_Chem_MedX</thingDef>
+                <countRange>15~35</countRange>
+            </li>
+
+            <!--__ Food __-->
+
+            <!-- Pre-War Food -->
+
+            <li Class="StockGenerator_SingleDef" MayRequire="Rick.FCP.PreWarFood">
+                <thingDef>FCP_Food_Cram</thingDef>
+                <countRange>25~60</countRange>
+            </li>
+
+            <li Class="StockGenerator_SingleDef" MayRequire="Rick.FCP.PreWarFood">
+                <thingDef>FCP_Food_Sugar_Bombs</thingDef>
+                <countRange>15~40</countRange>
+            </li>
+
+            <li Class="StockGenerator_SingleDef" MayRequire="Rick.FCP.PreWarFood">
+                <thingDef>FCP_Food_Fancy_Lad_Snack_Cakes</thingDef>
+                <countRange>10~25</countRange>
+            </li>
+
+            <!-- Nuka-Cola -->
+
+            <li Class="StockGenerator_SingleDef" MayRequire="Rick.FCP.NukaCola">
+                <thingDef>FCP_Nuka_Cola</thingDef>
+                <countRange>15~35</countRange>
+            </li>
+
+            <!--__ Weapons __-->
+
+            <!-- Pre-War Military Weapons -->
+
+            <li Class="StockGenerator_SingleDef" MayRequire="Rick.FCP.BallisticWeapons">
+                <thingDef>FCP_Gun_R91_Rifle</thingDef>
+                <countRange>2~5</countRange>
+            </li>
+
+            <li Class="StockGenerator_SingleDef" MayRequire="Rick.FCP.BallisticWeapons">
+                <thingDef>FCP_Gun_Combat_Rifle_Standard</thingDef>
+                <countRange>2~5</countRange>
+            </li>
+
             <!--__ Currency __-->
 
             <!-- US Dollars -->
