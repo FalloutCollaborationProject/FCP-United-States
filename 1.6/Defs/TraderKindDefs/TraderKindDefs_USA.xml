@@ -156,6 +156,48 @@
                 <countRange>2~5</countRange>
             </li>
 
+            <!--__ Grenades __-->
+
+            <li Class="StockGenerator_SingleDef" MayRequire="Rick.FCP.ExplosiveWeapons">
+                <thingDef>FCP_Grenade_Fragmentation</thingDef>
+                <countRange>5~12</countRange>
+            </li>
+
+            <li Class="StockGenerator_SingleDef" MayRequire="Rick.FCP.ExplosiveWeapons">
+                <thingDef>FCP_Grenade_Plasma</thingDef>
+                <countRange>3~8</countRange>
+            </li>
+
+            <li Class="StockGenerator_SingleDef" MayRequire="Rick.FCP.ExplosiveWeapons">
+                <thingDef>FCP_Grenade_Pulse</thingDef>
+                <countRange>3~6</countRange>
+            </li>
+
+            <li Class="StockGenerator_SingleDef" MayRequire="Rick.FCP.ExplosiveWeapons">
+                <thingDef>FCP_Grenade_Pulse</thingDef>
+                <countRange>3~6</countRange>
+            </li>
+
+            <li Class="StockGenerator_SingleDef" MayRequire="Rick.FCP.ExplosiveWeapons">
+                <thingDef>FCP_Grenade_Flashbang</thingDef>
+                <countRange>4~8</countRange>
+            </li>
+
+            <li Class="StockGenerator_SingleDef" MayRequire="Rick.FCP.ExplosiveWeapons">
+                <thingDef>FCP_Grenade_MFC</thingDef>
+                <countRange>2~5</countRange>
+            </li>
+
+            <li Class="StockGenerator_SingleDef" MayRequire="Rick.FCP.ExplosiveWeapons">
+                <thingDef>FCP_Grenade_Nuka</thingDef>
+                <countRange>2~4</countRange>
+            </li>
+
+            <li Class="StockGenerator_SingleDef" MayRequire="Rick.FCP.ExplosiveWeapons">
+                <thingDef>FCP_Grenade_Mininuke</thingDef>
+                <countRange>1~2</countRange>
+            </li>
+
             <!--__ Currency __-->
 
             <!-- US Dollars -->
