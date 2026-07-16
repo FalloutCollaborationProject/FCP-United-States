@@ -1219,6 +1219,8 @@
     
     <BackstoryDef>
         <defName>FCP_Backstory_USA_Child_Suburban_Scout</defName>
+        <bodyTypeMale>Male</bodyTypeMale>
+        <bodyTypeFemale>Female</bodyTypeFemale>
         <identifier>FCP_Backstory_USA_Child_Suburban_Scout</identifier>
         <slot>Childhood</slot>
         <title>Suburban Scout</title>
@@ -1237,6 +1239,8 @@
 
     <BackstoryDef>
         <defName>FCP_Backstory_USA_Child_Nuka_Cola_Junior_Taster</defName>
+        <bodyTypeMale>Male</bodyTypeMale>
+        <bodyTypeFemale>Female</bodyTypeFemale>
         <identifier>FCP_Backstory_USA_Child_Nuka_Cola_Junior_Taster</identifier>
         <slot>Childhood</slot>
         <title>Nuka-Cola Junior Taster</title>
@@ -1254,6 +1258,8 @@
     
     <BackstoryDef>
         <defName>FCP_Backstory_USA_Child_Red_Menace_Fan</defName>
+        <bodyTypeMale>Male</bodyTypeMale>
+        <bodyTypeFemale>Female</bodyTypeFemale>
         <identifier>FCP_Backstory_USA_Child_Red_Menace_Fan</identifier>
         <slot>Childhood</slot>
         <title>Red Menace Fan</title>
@@ -1271,6 +1277,8 @@
     
     <BackstoryDef>
         <defName>FCP_Backstory_USA_Child_Sugar_Bombs_Enthusiast</defName>
+        <bodyTypeMale>Male</bodyTypeMale>
+        <bodyTypeFemale>Female</bodyTypeFemale>
         <identifier>FCP_Backstory_USA_Child_Sugar_Bombs_Enthusiast</identifier>
         <slot>Childhood</slot>
         <title>Sugar Bombs Enthusiast</title>
@@ -1289,6 +1297,8 @@
     
     <BackstoryDef>
         <defName>FCP_Backstory_USA_Child_RobCo_Junior_Tinkerer</defName>
+        <bodyTypeMale>Male</bodyTypeMale>
+        <bodyTypeFemale>Female</bodyTypeFemale>
         <identifier>FCP_Backstory_USA_Child_RobCo_Junior_Tinkerer</identifier>
         <slot>Childhood</slot>
         <title>RobCo Junior Tinkerer</title>
@@ -1307,6 +1317,8 @@
 
     <BackstoryDef>
         <defName>FCP_Backstory_USA_Child_Vault_Tec_Lottery_Kid</defName>
+        <bodyTypeMale>Male</bodyTypeMale>
+        <bodyTypeFemale>Female</bodyTypeFemale>
         <identifier>FCP_Backstory_USA_Child_Vault_Tec_Lottery_Kid</identifier>
         <slot>Childhood</slot>
         <title>Vault-Tec Lottery Kid</title>
@@ -1325,6 +1337,8 @@
     
     <BackstoryDef>
         <defName>FCP_Backstory_USA_Child_Suburban_Gardener</defName>
+        <bodyTypeMale>Male</bodyTypeMale>
+        <bodyTypeFemale>Female</bodyTypeFemale>
         <identifier>FCP_Backstory_USA_Child_Suburban_Gardener</identifier>
         <slot>Childhood</slot>
         <title>Suburban Gardener</title>
@@ -1342,6 +1356,8 @@
     
     <BackstoryDef>
         <defName>FCP_Backstory_USA_Child_Silver_Shroud_Fan</defName>
+        <bodyTypeMale>Male</bodyTypeMale>
+        <bodyTypeFemale>Female</bodyTypeFemale>
         <identifier>FCP_Backstory_USA_Child_Silver_Shroud_Fan</identifier>
         <slot>Childhood</slot>
         <title>Silver Shroud Fan</title>
@@ -1360,6 +1376,8 @@
     
     <BackstoryDef>
         <defName>FCP_Backstory_USA_Child_Super_Duper_Mart_Helper</defName>
+        <bodyTypeMale>Male</bodyTypeMale>
+        <bodyTypeFemale>Female</bodyTypeFemale>
         <identifier>FCP_Backstory_USA_Child_Super_Duper_Mart_Helper</identifier>
         <slot>Childhood</slot>
         <title>Super Duper Mart Helper</title>
@@ -1377,6 +1395,8 @@
     
     <BackstoryDef>
         <defName>FCP_Backstory_USA_Child_Prewar_Schoolkid</defName>
+        <bodyTypeMale>Male</bodyTypeMale>
+        <bodyTypeFemale>Female</bodyTypeFemale>
         <identifier>FCP_Backstory_USA_Child_Prewar_Schoolkid</identifier>
         <slot>Childhood</slot>
         <title>Prewar Schoolkid</title>
@@ -1395,6 +1415,8 @@
     
     <BackstoryDef>
         <defName>FCP_Backstory_USA_Child_Giddyup_Buttercup_Collector</defName>
+        <bodyTypeMale>Male</bodyTypeMale>
+        <bodyTypeFemale>Female</bodyTypeFemale>
         <identifier>FCP_Backstory_USA_Child_Giddyup_Buttercup_Collector</identifier>
         <slot>Childhood</slot>
         <title>Giddyup Buttercup Collector</title>
@@ -1413,6 +1435,8 @@
 
     <BackstoryDef>
         <defName>FCP_Backstory_USA_Child_NukaWorld_Junior_Explorer</defName>
+        <bodyTypeMale>Male</bodyTypeMale>
+        <bodyTypeFemale>Female</bodyTypeFemale>
         <identifier>FCP_Backstory_USA_Child_NukaWorld_Junior_Explorer</identifier>
         <slot>Childhood</slot>
         <title>Nuka-World Junior Explorer</title>
@@ -1431,6 +1455,8 @@
     
     <BackstoryDef>
         <defName>FCP_Backstory_USA_Child_Hubris_Comics_Superfan</defName>
+        <bodyTypeMale>Male</bodyTypeMale>
+        <bodyTypeFemale>Female</bodyTypeFemale>
         <identifier>FCP_Backstory_USA_Child_Hubris_Comics_Superfan</identifier>
         <slot>Childhood</slot>
         <title>Hubris Comics Superfan</title>
@@ -1449,6 +1475,8 @@
     
     <BackstoryDef>
         <defName>FCP_Backstory_USA_Child_Red_Rocket_Junior_Mechanic</defName>
+        <bodyTypeMale>Male</bodyTypeMale>
+        <bodyTypeFemale>Female</bodyTypeFemale>
         <identifier>FCP_Backstory_USA_Child_Red_Rocket_Junior_Mechanic</identifier>
         <slot>Childhood</slot>
         <title>Red Rocket Junior Mechanic</title>
@@ -1466,6 +1494,8 @@
     
     <BackstoryDef>
         <defName>FCP_Backstory_USA_Child_Poseidon_Energy_Science_Fair_Kid</defName>
+        <bodyTypeMale>Male</bodyTypeMale>
+        <bodyTypeFemale>Female</bodyTypeFemale>
         <identifier>FCP_Backstory_USA_Child_Poseidon_Energy_Science_Fair_Kid</identifier>
         <slot>Childhood</slot>
         <title>Science Fair Kid</title>
@@ -1483,6 +1513,8 @@
     
     <BackstoryDef>
         <defName>FCP_Backstory_USA_Child_Red_Menace_Cartoon_Fan</defName>
+        <bodyTypeMale>Male</bodyTypeMale>
+        <bodyTypeFemale>Female</bodyTypeFemale>
         <identifier>FCP_Backstory_USA_Child_Red_Menace_Cartoon_Fan</identifier>
         <slot>Childhood</slot>
         <title>Red Menace Cartoon Fan</title>
@@ -1501,6 +1533,8 @@
     
     <BackstoryDef>
         <defName>FCP_Backstory_USA_Child_Sugar_Bombs_Prize_Winner</defName>
+        <bodyTypeMale>Male</bodyTypeMale>
+        <bodyTypeFemale>Female</bodyTypeFemale>
         <identifier>FCP_Backstory_USA_Child_Sugar_Bombs_Prize_Winner</identifier>
         <slot>Childhood</slot>
         <title>Sugar Bombs Prize Winner</title>
@@ -1518,6 +1552,8 @@
 
     <BackstoryDef>
         <defName>FCP_Backstory_USA_Child_Vault_Tec_Science_Club</defName>
+        <bodyTypeMale>Male</bodyTypeMale>
+        <bodyTypeFemale>Female</bodyTypeFemale>
         <identifier>FCP_Backstory_USA_Child_Vault_Tec_Science_Club</identifier>
         <slot>Childhood</slot>
         <title>Vault-Tec Science Club Member</title>
@@ -1535,6 +1571,8 @@
 
     <BackstoryDef>
         <defName>FCP_Backstory_USA_Child_Nuka_World_Arcade_Champion</defName>
+        <bodyTypeMale>Male</bodyTypeMale>
+        <bodyTypeFemale>Female</bodyTypeFemale>
         <identifier>FCP_Backstory_USA_Child_Nuka_World_Arcade_Champion</identifier>
         <slot>Childhood</slot>
         <title>Nuka-World Arcade Champion</title>
@@ -1553,6 +1591,8 @@
     
     <BackstoryDef>
         <defName>FCP_Backstory_USA_Child_Hubris_Comics_Drawing_Contestant</defName>
+        <bodyTypeMale>Male</bodyTypeMale>
+        <bodyTypeFemale>Female</bodyTypeFemale>
         <identifier>FCP_Backstory_USA_Child_Hubris_Comics_Drawing_Contestant</identifier>
         <slot>Childhood</slot>
         <title>Hubris Comics Drawing Contestant</title>
