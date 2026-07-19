@@ -35,34 +35,6 @@
         <weaponMoney>9999</weaponMoney>
     </PawnKindDef>
 
-    <!-- President Richardson -->
-    
-    <PawnKindDef ParentName="FCP_USAkindBase">
-        <defName>FCP_Pawnkind_USA_President_Richardson</defName>
-        <label>President</label>
-        <factionLeader>true</factionLeader>
-        <combatPower>50</combatPower>
-        <apparelRequired>
-            <li>FCP_Apparel_USA_Presidents_Suit</li>
-        </apparelRequired>
-        <initialWillRange>3~5</initialWillRange>
-        <initialResistanceRange>19~30</initialResistanceRange>
-        <backstoryFiltersOverride>
-            <li>
-                <categoriesChildhood>
-                    <li>FCP_Backstory_USA_Child</li>
-                </categoriesChildhood>
-                <categoriesAdulthood>
-                    <li>FCP_Backstory_USA_President_Richardson</li>
-                </categoriesAdulthood>
-            </li>
-        </backstoryFiltersOverride>
-        <pawnGroupDevelopmentStage>Adult</pawnGroupDevelopmentStage>
-        <weaponTags>
-            <li>FCP_Weapon_USA_Alloy_Steel_10mm_Pistol</li>
-        </weaponTags>
-    </PawnKindDef>
-
     <!-- Secretary of Agriculture Thomas Eckhart -->
     
     <PawnKindDef ParentName="FCP_USAkindBase">

@@ -28,6 +28,9 @@
         <canSiege>true</canSiege>
         <canStageAttacks>true</canStageAttacks>
         <leaderTitle>President</leaderTitle>
+        <fixedLeaderKinds>
+            <li>FCP_Pawnkind_USA_Army_General</li>
+        </fixedLeaderKinds>
         <factionIconPath>World_Icon/United_States_Icon/FCP_United_States_World_Icon</factionIconPath>
         <techLevel>Industrial</techLevel>
         <fixedName>United States of America</fixedName>
@@ -199,20 +202,16 @@
 
             <!-- USA Peaceful -->
 
-            <li Class="FCP.Core.GroupMakerWithCustomChar">
+            <li>
                 <kindDef>Peaceful</kindDef>
                 <options>
 
                 </options>
-                <characterDefs>
-                    <li>FCP_Character_USA_President_Richardson</li>
-                </characterDefs>
-                <characterChance>0.35</characterChance>
             </li>
 
-            <!-- USA Secret Service Presidential Guard -->
+            <!-- USA Secret Service Guard -->
 
-            <li Class="FCP.Core.GroupMakerWithCustomChar">
+            <li>
                 <kindDef>Combat</kindDef>
                 <disallowedStrategies>
                     <li>EmergeFromWater</li>
@@ -221,10 +220,6 @@
                     <FCP_Pawnkind_USA_Secret_Service_Agent>15</FCP_Pawnkind_USA_Secret_Service_Agent>
                     <FCP_Pawnkind_USA_Secret_Service_Heavy_Agent>5</FCP_Pawnkind_USA_Secret_Service_Heavy_Agent>
                 </options>
-                <characterDefs>
-                    <li>FCP_Character_USA_President_Richardson</li>
-                </characterDefs>
-                <characterChance>0.75</characterChance>
             </li>
 
             <!--__________ USA Traders __________-->
