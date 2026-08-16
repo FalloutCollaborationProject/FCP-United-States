@@ -64,14 +64,50 @@
     </PawnKindDef>
 
     <!-- General Constantine Chase -->
-    
+
     <PawnKindDef ParentName="FCP_USAkindBase">
         <defName>FCP_Pawnkind_USA_General_Chase</defName>
         <label>General</label>
-        <combatPower>50</combatPower>
-        <apparelMoney>400~600</apparelMoney>
+        <showInDebugSpawner>false</showInDebugSpawner>
+        <combatPower>140</combatPower>
+        <itemQuality>Excellent</itemQuality>
+        <apparelMoney>9999</apparelMoney>
+        <apparelAllowHeadgearChance>1</apparelAllowHeadgearChance>
+        <apparelIgnoreSeasons>true</apparelIgnoreSeasons>
+        <apparelRequired>
+            <li MayRequire="Rick.FCP.PowerArmor">FCP_Apparel_Power_Armor_Frame</li>
+            <li MayRequire="Rick.FCP.PowerArmor">FCP_Apparel_USA_Army_T51_Power_Armor</li>
+            <li MayRequire="Rick.FCP.PowerArmor">FCP_Apparel_USA_Army_T51_Power_Armor_Helmet</li>
+        </apparelRequired>
+        <initialWillRange>3~5</initialWillRange>
+        <initialResistanceRange>19~30</initialResistanceRange>
+        <backstoryFiltersOverride>
+            <li>
+                <categoriesChildhood>
+                    <li>FCP_Backstory_USA_Child</li>
+                </categoriesChildhood>
+                <categoriesAdulthood>
+                    <li>FCP_Backstory_USA_General_Chase</li>
+                </categoriesAdulthood>
+            </li>
+        </backstoryFiltersOverride>
+        <pawnGroupDevelopmentStage>Adult</pawnGroupDevelopmentStage>
+        <weaponMoney>9999</weaponMoney>
+        <weaponTags>
+            <li>FCP_Weapon_USA_Alloy_Steel_10mm_Pistol</li>
+        </weaponTags>
+    </PawnKindDef>
+
+    <!-- Senator Sam Blackwell -->
+
+    <PawnKindDef ParentName="FCP_USAkindBase">
+        <defName>FCP_Pawnkind_USA_Senator_Blackwell</defName>
+        <label>Senator</label>
+        <showInDebugSpawner>false</showInDebugSpawner>
+        <combatPower>40</combatPower>
+        <apparelMoney>500~800</apparelMoney>
         <apparelTags>
-            <li>FCP_USA_General</li>
+            <li>FCP_USA_Suit</li>
         </apparelTags>
         <initialWillRange>1~3</initialWillRange>
         <initialResistanceRange>10~17</initialResistanceRange>
@@ -81,7 +117,36 @@
                     <li>FCP_Backstory_USA_Child</li>
                 </categoriesChildhood>
                 <categoriesAdulthood>
-                    <li>FCP_Backstory_USA_General_Chase</li>
+                    <li>FCP_Backstory_USA_Senator_Blackwell</li>
+                </categoriesAdulthood>
+            </li>
+        </backstoryFiltersOverride>
+        <pawnGroupDevelopmentStage>Adult</pawnGroupDevelopmentStage>
+        <weaponTags>
+            <li>FCP_Weapon_USA_Alloy_Steel_10mm_Pistol</li>
+        </weaponTags>
+    </PawnKindDef>
+
+    <!-- Ellen Jallotsen -->
+
+    <PawnKindDef ParentName="FCP_USAkindBase">
+        <defName>FCP_Pawnkind_USA_Jallotsen</defName>
+        <label>Senate Candidate</label>
+        <showInDebugSpawner>false</showInDebugSpawner>
+        <combatPower>35</combatPower>
+        <apparelMoney>500~800</apparelMoney>
+        <apparelTags>
+            <li>FCP_USA_Suit</li>
+        </apparelTags>
+        <initialWillRange>1~3</initialWillRange>
+        <initialResistanceRange>10~17</initialResistanceRange>
+        <backstoryFiltersOverride>
+            <li>
+                <categoriesChildhood>
+                    <li>FCP_Backstory_USA_Child</li>
+                </categoriesChildhood>
+                <categoriesAdulthood>
+                    <li>FCP_Backstory_USA_Jallotsen</li>
                 </categoriesAdulthood>
             </li>
         </backstoryFiltersOverride>

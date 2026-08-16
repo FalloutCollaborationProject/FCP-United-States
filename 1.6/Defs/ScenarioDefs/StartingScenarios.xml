@@ -17,6 +17,10 @@
             </playerFaction>
             <parts>
 
+                <li Class="FCP.Core.GOAT.ScenPart_GOATExam">
+                    <def>FCP_GOATExam</def>
+                </li>
+
                 <!-- Config pages -->
                 <li Class="ScenPart_ConfigPage_ConfigureStartingPawns_KindDefs">
                     <def>ConfigurePawnsKindDefs</def>
@@ -50,6 +54,12 @@
                 <li Class="ScenPart_PlayerPawnsArriveMethod">
                     <def>PlayerPawnsArriveMethod</def>
                     <method>Standing</method>
+                </li>
+
+                <li Class="FCP.Enlist.ScenPart_StartEnlisted">
+                    <def>FCP_StartEnlisted</def>
+                    <factionDef>FCP_Faction_USA</factionDef>
+                    <enlistOptionsDef>FCP_Enlistment_USA</enlistOptionsDef>
                 </li>
 
                 <!-- Player pawns modifiers -->
@@ -88,9 +98,10 @@
                 </li>
 
                 <!-- Game start dialog -->
-                <li Class="ScenPart_GameStartDialog">
+                <li Class="FCP.Core.ScenPart_TerminalStartDialog">
                     <def>GameStartDialog</def>
-                    <text>Stranded behind enemy lines after a failed operation, your infantry platoon must rely on teamwork and resourcefulness to survive. Cut off from support and surrounded by hostile forces, you must navigate dangerous territory, manage scarce supplies, and find a way to safety.</text>
+                    <title>Sitrep</title>
+                    <text>It is the year [FCP_Year]. Stranded behind enemy lines after a failed operation, your infantry platoon must rely on teamwork and resourcefulness to survive. Cut off from support and surrounded by hostile forces, you must navigate dangerous territory, manage scarce supplies, and find a way to safety.</text>
                     <closeSound>FCP_Sound_War_Never_Changes</closeSound>
                 </li>
 

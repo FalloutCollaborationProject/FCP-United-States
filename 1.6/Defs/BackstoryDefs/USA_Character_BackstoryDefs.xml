@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+    <!--__________ Named Character Backstories __________-->
+
+    <!-- General Constantine Chase -->
+
+    <BackstoryDef>
+        <defName>FCP_Backstory_USA_General_Chase</defName>
+        <identifier>FCP_Backstory_USA_General_Chase</identifier>
+        <slot>Adulthood</slot>
+        <title>Commander, Anchorage Winterized Armor Corps</title>
+        <titleShort>General</titleShort>
+        <description>Led the winterized T-51 power armor units that finally broke the Chinese line at Anchorage, trading a generation of soldiers for a few hundred miles of frozen coastline. Came home a hero and never stopped talking about it.</description>
+        <skillGains>
+            <Shooting>5</Shooting>
+            <Social>3</Social>
+            <Intellectual>2</Intellectual>
+        </skillGains>
+        <workDisables>None</workDisables>
+        <requiredWorkTags>Violent</requiredWorkTags>
+        <spawnCategories>
+            <li>FCP_Backstory_USA_General_Chase</li>
+        </spawnCategories>
+        <bodyTypeFemale>Female</bodyTypeFemale>
+        <bodyTypeMale>Male</bodyTypeMale>
+        <possessions />
+    </BackstoryDef>
+
+    <!-- Senator Sam Blackwell -->
+
+    <BackstoryDef>
+        <defName>FCP_Backstory_USA_Senator_Blackwell</defName>
+        <identifier>FCP_Backstory_USA_Senator_Blackwell</identifier>
+        <slot>Adulthood</slot>
+        <title>Senator, Appalachia Territory</title>
+        <titleShort>Senator</titleShort>
+        <description>Spent two terms defending Appalachian mining and manufacturing interests on the Senate floor, trading favors with the coal barons back home for votes on the war appropriations bills.</description>
+        <skillGains>
+            <Social>5</Social>
+            <Intellectual>3</Intellectual>
+        </skillGains>
+        <workDisables>None</workDisables>
+        <requiredWorkTags>None</requiredWorkTags>
+        <spawnCategories>
+            <li>FCP_Backstory_USA_Senator_Blackwell</li>
+        </spawnCategories>
+        <bodyTypeFemale>Female</bodyTypeFemale>
+        <bodyTypeMale>Male</bodyTypeMale>
+        <possessions />
+    </BackstoryDef>
+
+    <!-- Ellen Jallotsen -->
+
+    <BackstoryDef>
+        <defName>FCP_Backstory_USA_Jallotsen</defName>
+        <identifier>FCP_Backstory_USA_Jallotsen</identifier>
+        <slot>Adulthood</slot>
+        <title>Special Election Candidate</title>
+        <titleShort>Candidate</titleShort>
+        <description>Ran a last-minute campaign for a special Senate seat, shaking hands and giving stump speeches with the vote just days away. The bombs fell before anyone counted a ballot.</description>
+        <skillGains>
+            <Social>4</Social>
+            <Intellectual>2</Intellectual>
+        </skillGains>
+        <workDisables>None</workDisables>
+        <requiredWorkTags>None</requiredWorkTags>
+        <spawnCategories>
+            <li>FCP_Backstory_USA_Jallotsen</li>
+        </spawnCategories>
+        <bodyTypeFemale>Female</bodyTypeFemale>
+        <bodyTypeMale>Male</bodyTypeMale>
+        <possessions />
+    </BackstoryDef>
+
+</Defs>
