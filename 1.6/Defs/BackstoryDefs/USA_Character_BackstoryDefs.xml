@@ -11,7 +11,7 @@
         <slot>Adulthood</slot>
         <title>Commander, Anchorage Winterized Armor Corps</title>
         <titleShort>General</titleShort>
-        <description>Led the winterized T-51 power armor units that finally broke the Chinese line at Anchorage, trading a generation of soldiers for a few hundred miles of frozen coastline. Came home a hero and never stopped talking about it.</description>
+        <description>Spearheaded the winterized T-51 power armor assault that finally reclaimed Anchorage after eleven years of grinding war, a clean, total victory that made him a household name back home. Never let anyone forget it.</description>
         <skillGains>
             <Shooting>5</Shooting>
             <Social>3</Social>
