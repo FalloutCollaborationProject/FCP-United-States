@@ -583,6 +583,29 @@
         <possessions />
     </BackstoryDef>
 
+    <!-- Quartermaster -->
+
+    <BackstoryDef>
+        <defName>FCP_Backstory_USA_Quartermaster</defName>
+        <identifier>FCP_Backstory_USA_Quartermaster</identifier>
+        <slot>Adulthood</slot>
+        <title>Quartermaster</title>
+        <titleShort>Quartermaster</titleShort>
+        <description>Kept the Army's supply lines running before the war, tracking rations, ammunition, and equipment across dozens of depots. Knows the value of every crate that crosses their ledger.</description>
+        <skillGains>
+            <Social>3</Social>
+            <Intellectual>3</Intellectual>
+        </skillGains>
+        <workDisables>None</workDisables>
+        <requiredWorkTags>None</requiredWorkTags>
+        <spawnCategories>
+            <li>FCP_Backstory_USA_Quartermaster</li>
+        </spawnCategories>
+        <bodyTypeFemale>Female</bodyTypeFemale>
+        <bodyTypeMale>Male</bodyTypeMale>
+        <possessions />
+    </BackstoryDef>
+
     <!--_ US Army _-->
     <!-- U.S. Army Infantry -->
     
@@ -838,8 +861,31 @@
         </forcedTraits>
     </BackstoryDef>
 
+    <!-- U.S. Army Mechanized Infantry -->
+
+    <BackstoryDef>
+        <defName>FCP_Backstory_USA_Army_Mechanized_Infantry</defName>
+        <identifier>FCP_Backstory_USA_Army_Mechanized_Infantry</identifier>
+        <slot>Adulthood</slot>
+        <title>U.S. Mechanized Infantry</title>
+        <titleShort>U.S. Mech. Infantry</titleShort>
+        <description>Fought sealed inside powered armor on the pre-war front lines, trading mobility for a walking fortress' worth of firepower and protection. Trained to shrug off fire that would kill an ordinary soldier and keep advancing.</description>
+        <skillGains>
+            <Shooting>4</Shooting>
+            <Melee>3</Melee>
+        </skillGains>
+        <workDisables>None</workDisables>
+        <requiredWorkTags>Violent</requiredWorkTags>
+        <spawnCategories>
+            <li>FCP_Backstory_USA_Army_Mechanized_Infantry</li>
+        </spawnCategories>
+        <bodyTypeFemale>Female</bodyTypeFemale>
+        <bodyTypeMale>Male</bodyTypeMale>
+        <possessions />
+    </BackstoryDef>
+
     <!-- U.S. Army Vertibird Pilot -->
-    
+
     <BackstoryDef>
         <defName>FCP_Backstory_USA_Army_Vertibird_Pilot</defName>
         <identifier>FCP_Backstory_USA_Army_Vertibird_Pilot</identifier>

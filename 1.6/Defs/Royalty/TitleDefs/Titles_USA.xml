@@ -64,7 +64,7 @@
                     <li>FullHead</li>
                 </bodyPartGroupsMatchAny>
                 <requiredTags>
-                    <li>FCP_USA_</li>
+                    <li>FCP_USA_Officer</li>
                 </requiredTags>
             </li>
         </requiredApparel>
@@ -93,7 +93,7 @@
                     <li>FullHead</li>
                 </bodyPartGroupsMatchAny>
                 <requiredTags>
-                    <li>FCP_USA_T</li>
+                    <li>FCP_USA_General</li>
                 </requiredTags>
             </li>
         </requiredApparel>
@@ -141,7 +141,7 @@
                     <li>Torso</li>
                 </bodyPartGroupsMatchAny>
                 <requiredTags>
-                    <li>FCP_USA_</li>
+                    <li>FCP_USA_Marine_Armor</li>
                 </requiredTags>
             </li>
             <li>
@@ -150,7 +150,7 @@
                     <li>FullHead</li>
                 </bodyPartGroupsMatchAny>
                 <requiredTags>
-                    <li>FCP_USA_</li>
+                    <li>FCP_USA_Marine_Armor</li>
                 </requiredTags>
             </li>
         </requiredApparel>
@@ -161,7 +161,7 @@
     <RoyalTitleDef ParentName="FCP_Base_Empire_Titles">
         <defName>FCP_Title_USA_Marine_Colonel</defName>
         <label>US Marine Colonel</label>
-        <description>.</description>
+        <description>The highest rank achievable within the United States Marine Corps without a political ally, commanding at the battalion level and beyond.</description>
         <tags>
             <li>FCP_Title_USA</li>
         </tags>
@@ -177,7 +177,7 @@
                     <li>Torso</li>
                 </bodyPartGroupsMatchAny>
                 <requiredTags>
-                    <li>FCP_USA_</li>
+                    <li>FCP_USA_Marine_Armor</li>
                 </requiredTags>
             </li>
             <li>
@@ -186,7 +186,7 @@
                     <li>FullHead</li>
                 </bodyPartGroupsMatchAny>
                 <requiredTags>
-                    <li>FCP_USA_</li>
+                    <li>FCP_USA_Marine_Armor</li>
                 </requiredTags>
             </li>
         </requiredApparel>

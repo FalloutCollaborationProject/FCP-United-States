@@ -76,9 +76,8 @@
             <li>
                 <categories>
                     <li>FCP_Backstory_USA_Citizen</li>
-                    <li>FCP_Backstory_USA_Salesman</li>
                     <li>FCP_Backstory_USA_Tax_Collector</li>
-                    <li>FCP_Backstory_Quartermaster</li>
+                    <li>FCP_Backstory_USA_Quartermaster</li>
                     <li>FCP_Backstory_USA_Army_Infantry</li>
                     <li>FCP_Backstory_USA_Army_Support</li>
                     <li>FCP_Backstory_USA_Army_Vertibird_Pilot</li>
@@ -145,7 +144,10 @@
                     <li>EmergeFromWater</li>
                 </disallowedStrategies>
                 <options>
-
+                    <FCP_Pawnkind_USA_Army_Infantry>15</FCP_Pawnkind_USA_Army_Infantry>
+                    <FCP_Pawnkind_USA_Army_Support>5</FCP_Pawnkind_USA_Army_Support>
+                    <FCP_Pawnkind_USA_Army_Officer>3</FCP_Pawnkind_USA_Army_Officer>
+                    <FCP_Pawnkind_USA_Army_General>1</FCP_Pawnkind_USA_Army_General>
                 </options>
             </li>
 
@@ -156,7 +158,7 @@
                 <kindDef>Combat</kindDef>
                 <disallowedStrategies />
                 <options>
-                    <FCP_Pawnkind_USA_Marine_USS_Democracy_Combat_Armor>10</FCP_Pawnkind_USA_Marine_USS_Democracy_Combat_Armor>
+                    <FCP_Pawnkind_USA_Marine_Infantry>10</FCP_Pawnkind_USA_Marine_Infantry>
                     <FCP_Pawnkind_USA_Marine_USS_Democracy_Combat_Armor>10</FCP_Pawnkind_USA_Marine_USS_Democracy_Combat_Armor>
                 </options>
             </li>
@@ -205,7 +207,8 @@
             <li>
                 <kindDef>Peaceful</kindDef>
                 <options>
-
+                    <FCP_Pawnkind_USA_Citizen>15</FCP_Pawnkind_USA_Citizen>
+                    <FCP_Pawnkind_USA_Army_Infantry>3</FCP_Pawnkind_USA_Army_Infantry>
                 </options>
             </li>
 
@@ -235,10 +238,10 @@
                     <FCP_Pawnkind_USA_Quartermaster>1</FCP_Pawnkind_USA_Quartermaster>
                 </traders>
                 <carriers>
-
+                    <FCP_Animal_Brahmin>4</FCP_Animal_Brahmin>
                 </carriers>
                 <guards>
-
+                    <FCP_Pawnkind_USA_Army_Infantry>3</FCP_Pawnkind_USA_Army_Infantry>
                 </guards>
             </li>
 
@@ -250,13 +253,13 @@
                     <li>FCP_Caravan_USA_Prisoner_Exchange</li>
                 </traderKinds>
                 <traders>
-
+                    <FCP_Pawnkind_USA_Quartermaster>1</FCP_Pawnkind_USA_Quartermaster>
                 </traders>
                 <carriers>
-
+                    <FCP_Animal_Brahmin>3</FCP_Animal_Brahmin>
                 </carriers>
                 <guards>
-
+                    <FCP_Pawnkind_USA_Army_Infantry>4</FCP_Pawnkind_USA_Army_Infantry>
                 </guards>
 
             </li>
@@ -282,7 +285,11 @@
             <li>
                 <kindDef>Settlement</kindDef>
                 <options>
-
+                    <FCP_Pawnkind_USA_Citizen>20</FCP_Pawnkind_USA_Citizen>
+                    <FCP_Pawnkind_USA_Army_Infantry>10</FCP_Pawnkind_USA_Army_Infantry>
+                    <FCP_Pawnkind_USA_Army_Officer>3</FCP_Pawnkind_USA_Army_Officer>
+                    <FCP_Pawnkind_USA_Engineer>5</FCP_Pawnkind_USA_Engineer>
+                    <FCP_Pawnkind_USA_Army_General>1</FCP_Pawnkind_USA_Army_General>
                 </options>
             </li>
         </pawnGroupMakers>
