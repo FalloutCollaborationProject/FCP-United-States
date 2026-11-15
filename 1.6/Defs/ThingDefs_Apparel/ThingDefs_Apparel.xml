@@ -493,13 +493,10 @@
 
     <!-- Secret Service Underarmor -->
 
-    <ThingDef ParentName="ApparelMakeableBase">
+    <ThingDef ParentName="FCP_Armor_Machineable_Base">
         <defName>FCP_Apparel_USA_Secret_Service_Underarmor</defName>
         <label>Secret Service Underarmor</label>
         <description>A specialized tactical underarmor worn by United States Secret Service agents beneath their armor plating. Constructed from advanced ballistic weave and moisture-wicking fibers, it provides a baseline layer of protection and climate control. The carefully designed cut ensures full range of motion while maintaining professional appearance under formal attire when needed.</description>
-        <thingCategories>
-            <li>ApparelArmor</li>
-        </thingCategories>
         <graphicData>
             <texPath>Things/Apparel/US_Secret_Service_Underarmor/FCP_US_Secret_Service_Underarmor</texPath>
             <graphicClass>Graphic_Single</graphicClass>

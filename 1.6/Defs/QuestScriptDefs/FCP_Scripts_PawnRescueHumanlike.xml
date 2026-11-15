@@ -39,6 +39,7 @@
                 </li>
                 <li Class="FCP.Core.RadiantQuests.QuestNode_GetFactionFromList">
                     <storeAs>enemyFaction</storeAs>
+                    <mustBeNonHostile>false</mustBeNonHostile>
                     <!--The faction def that will be guarding-->
                     <factionDefs>
                         <li>PirateWaster</li>
@@ -187,6 +188,7 @@
                 </li>
                 <li Class="FCP.Core.RadiantQuests.QuestNode_GetFactionFromList">
                     <storeAs>enemyFaction</storeAs>
+                    <mustBeNonHostile>false</mustBeNonHostile>
                     <!--The faction def that will be guarding-->
                     <factionDefs>
                         <li>PirateWaster</li>
@@ -203,7 +205,7 @@
                 <li Class="FCP.Core.RadiantQuests.QuestNode_GetPawnKind">
                     <!--Dont change storeAs its hardcoded in C#-->
                     <storeAs>prisonerPawnKind</storeAs>
-                    <pawnKindDef>FCP_Pawnkind_USA_Infantry</pawnKindDef>
+                    <pawnKindDef>FCP_Pawnkind_USA_Army_Infantry</pawnKindDef>
                 </li>
                 <li Class="QuestNode_GetRandomInRangeFloat">
                     <storeAs>chanceToJoinVal</storeAs>
