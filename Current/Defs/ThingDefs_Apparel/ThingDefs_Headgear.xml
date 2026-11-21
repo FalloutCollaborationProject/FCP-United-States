@@ -107,9 +107,9 @@
             <MaxHitPoints>180</MaxHitPoints>
             <MarketValue>650</MarketValue>
             <Mass>2.5</Mass>
-            <ArmorRating_Sharp>1.80</ArmorRating_Sharp>
-            <ArmorRating_Blunt>1.60</ArmorRating_Blunt>
-            <ArmorRating_Heat>1.20</ArmorRating_Heat>
+            <ArmorRating_Sharp>1.50</ArmorRating_Sharp>
+            <ArmorRating_Blunt>0.80</ArmorRating_Blunt>
+            <ArmorRating_Heat>0.65</ArmorRating_Heat>
             <Insulation_Cold>4</Insulation_Cold>
             <Insulation_Heat>2</Insulation_Heat>
             <EquipDelay>1.0</EquipDelay>
@@ -278,9 +278,9 @@
             <MaxHitPoints>200</MaxHitPoints>
             <MarketValue>780</MarketValue>
             <Mass>2.8</Mass>
-            <ArmorRating_Sharp>1.95</ArmorRating_Sharp>
-            <ArmorRating_Blunt>1.72</ArmorRating_Blunt>
-            <ArmorRating_Heat>1.30</ArmorRating_Heat>
+            <ArmorRating_Sharp>1.60</ArmorRating_Sharp>
+            <ArmorRating_Blunt>0.90</ArmorRating_Blunt>
+            <ArmorRating_Heat>0.70</ArmorRating_Heat>
             <Insulation_Cold>5</Insulation_Cold>
             <Insulation_Heat>3</Insulation_Heat>
             <EquipDelay>1.2</EquipDelay>
@@ -377,7 +377,7 @@
         <label>US Army T-51 Power Armor Helmet</label>
         <description>A United States Army variant of the T-51 power armor helmet. Painted in military olive drab with Army insignia, this helmet provides the legendary protection of the T-51 system while marking its wearer as a member of the pre-war American mechanized infantry.</description>
         <graphicData>
-            <texPath>Things/Apparel/US_T51_Power_Armor/FCP_US_T51_Power_Armor_Helmet_south</texPath>
+            <texPath>Things/Apparel/US_T51_Power_Armor/FCP_T51_US_Army_Helmet</texPath>
             <graphicClass>Graphic_Single</graphicClass>
         </graphicData>
         <statBases>
@@ -387,7 +387,7 @@
             <ShootingAccuracyPawn>0.03</ShootingAccuracyPawn>
         </equippedStatOffsets>
         <apparel>
-            <wornGraphicPath>Things/Apparel/US_T51_Power_Armor/FCP_US_T51_Power_Armor_Helmet</wornGraphicPath>
+            <wornGraphicPath>Things/Apparel/US_T51_Power_Armor/FCP_T51_US_Army_Helmet</wornGraphicPath>
             <tags>
                 <li>FCP_USA_Army_Power_Armor</li>
                 <li>FCP_Power_Armor_Helmet</li>
@@ -404,7 +404,7 @@
         <label>US Army T-60 Power Armor Helmet</label>
         <description>The helmet component of the United States Army's T-60 power armor. Bearing the colors and insignia of the pre-war military, this advanced helmet combines cutting-edge heads-up display technology with maximum protection, representing the peak of American power armor engineering before the Great War.</description>
         <graphicData>
-            <texPath>Things/Apparel/US_T60_Power_Armor/FCP_US_T60_Power_Armor_Helmet_south</texPath>
+            <texPath>Things/Apparel/US_T60_Power_Armor/FCP_T60_US_Army_Helmet</texPath>
             <graphicClass>Graphic_Single</graphicClass>
         </graphicData>
         <statBases>
@@ -414,7 +414,7 @@
             <ShootingAccuracyPawn>0.04</ShootingAccuracyPawn>
         </equippedStatOffsets>
         <apparel>
-            <wornGraphicPath>Things/Apparel/US_T60_Power_Armor/FCP_US_T60_Power_Armor_Helmet</wornGraphicPath>
+            <wornGraphicPath>Things/Apparel/US_T60_Power_Armor/FCP_T60_US_Army_Helmet</wornGraphicPath>
             <tags>
                 <li>FCP_USA_Army_Power_Armor_Elite</li>
                 <li>FCP_Power_Armor_Helmet</li>

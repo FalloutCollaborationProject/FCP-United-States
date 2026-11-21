@@ -338,7 +338,7 @@
         <slot>Adulthood</slot>
         <title>Suburban Gardener</title>
         <titleShort>Gardener</titleShort>
-        <description>Maintained a pristine lawn and vegetable garden in the suburbs, winning local awards for best tomatoes. Knows how to coax life from the soil—even if it’s a little irradiated.</description>
+        <description>Maintained a pristine lawn and vegetable garden in the suburbs, winning local awards for best tomatoes. Knows how to coax life from the soil, even if it's a little irradiated.</description>
         <skillGains>
             <Plants>3</Plants>
             <Artistic>1</Artistic>
@@ -453,7 +453,7 @@
         <slot>Adulthood</slot>
         <title>Radio News Anchor</title>
         <titleShort>News Anchor</titleShort>
-        <description>Delivered the latest headlines and government bulletins over the airwaves. Calm under pressure, with a voice trusted by millions—at least until the sirens sounded.</description>
+        <description>Delivered the latest headlines and government bulletins over the airwaves. Calm under pressure, with a voice trusted by millions, at least until the sirens sounded.</description>
         <skillGains>
             <Social>3</Social>
             <Intellectual>2</Intellectual>
@@ -545,7 +545,7 @@
         <slot>Adulthood</slot>
         <title>Nuka-World Entertainer</title>
         <titleShort>Entertainer</titleShort>
-        <description>Performed at Nuka-World, dazzling crowds with magic tricks and song. Knows how to keep an audience smiling—even when the power flickers.</description>
+        <description>Performed at Nuka-World, dazzling crowds with magic tricks and song. Knows how to keep an audience smiling, even when the power flickers.</description>
         <skillGains>
             <Artistic>3</Artistic>
             <Social>2</Social>

@@ -11,7 +11,6 @@
         <defName>FCP_Gun_USA_Alloy_Steel_Assault_Rifle</defName>
         <label>Alloy Steel Assault Rifle</label>
         <description>Built from hardened alloy steel and precision-machined components, this assault rifle delivers consistent, high-velocity fire under harsh conditions. Balanced ergonomics and a tuned gas system keep recoil manageable, making rapid follow-up shots practical even in heavy combat. Favored by hardened units for its durability and ability to punch through field-grade armor.</description>
-        <!-- A rugged alloy-steel assault rifle engineered for reliability, high muzzle velocity, and excellent armor penetration. -->
         <graphicData>
             <texPath>Weapons/FCP_Alloy_Steel_Assault_Rifle</texPath>
             <graphicClass>Graphic_Single</graphicClass>
