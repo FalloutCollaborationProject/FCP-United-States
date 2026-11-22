@@ -24,7 +24,8 @@
         <pawnsPlural>Americans</pawnsPlural>
         <categoryTag>Outlander</categoryTag>
         <settlementGenerationWeight>1</settlementGenerationWeight>
-        <requiredCountAtGameStart>1</requiredCountAtGameStart>
+        <requiredCountAtGameStart>0</requiredCountAtGameStart>
+        <startingCountAtWorldCreation>0</startingCountAtWorldCreation>
         <canSiege>true</canSiege>
         <canStageAttacks>true</canStageAttacks>
         <leaderTitle>President</leaderTitle>
@@ -163,19 +164,6 @@
                 </options>
             </li>
 
-            <!-- USA Alaskan Squad -->
-
-            <li>
-                <!-- Distance fights, Alaskan troopers -->
-                <kindDef>Combat</kindDef>
-                <disallowedStrategies>
-                    <li>EmergeFromWater</li>
-                </disallowedStrategies>
-                <options>
-
-                </options>
-            </li>
-
             <!-- USA Army T-51 Power Armor Squad -->
 
             <li>
@@ -185,7 +173,8 @@
                     <li>EmergeFromWater</li>
                 </disallowedStrategies>
                 <options>
-
+                    <FCP_Pawnkind_USA_Army_Mechanized_Infantry>10</FCP_Pawnkind_USA_Army_Mechanized_Infantry>
+                    <FCP_Pawnkind_USA_Army_Officer>1</FCP_Pawnkind_USA_Army_Officer>
                 </options>
             </li>
 
@@ -198,7 +187,8 @@
                     <li>EmergeFromWater</li>
                 </disallowedStrategies>
                 <options>
-                
+                    <FCP_Pawnkind_USA_Army_T60_Infantry>8</FCP_Pawnkind_USA_Army_T60_Infantry>
+                    <FCP_Pawnkind_USA_Army_Mechanized_Infantry>4</FCP_Pawnkind_USA_Army_Mechanized_Infantry>
                 </options>
             </li>
 
@@ -302,6 +292,34 @@
             <!-- USA Dollars -->
             <li Class="FCP.Currencies.CurrencyReplacement">
                 <currency>FCP_Currency_USA_Pre_War_Dollar</currency>
+            </li>
+            <!-- Settlement placement -->
+            <li Class="FCP.Factions.FactionExtension_SettlementControl">
+                <allowedBiomes>
+                    <li>TemperateForest</li>
+                    <li>TemperateSwamp</li>
+                    <li>BorealForest</li>
+                    <li>ColdBog</li>
+                    <li>Tundra</li>
+                    <li>AridShrubland</li>
+                    <li>Desert</li>
+                    <li>TropicalRainforest</li>
+                    <li>TropicalSwamp</li>
+                    <li MayRequire="Ludeon.RimWorld.Odyssey">Grasslands</li>
+                    <li MayRequire="Ludeon.RimWorld.Odyssey">Glowforest</li>
+                    <li MayRequire="Ludeon.RimWorld.Odyssey">Scarlands</li>
+                    <li MayRequire="Rick.FCP.Biomes">FCP_Biome_TheDivide</li>
+                    <li MayRequire="Rick.FCP.Biomes">FCP_Biome_TheMire</li>
+                    <li MayRequire="Rick.FCP.Biomes">FCP_Biome_ZionCanyon</li>
+                    <li MayRequire="Rick.FCP.Biomes">FCP_Biome_TheBoneyard</li>
+                </allowedBiomes>
+                <preferredBiomes>
+                    <li>TemperateForest</li>
+                    <li>TemperateSwamp</li>
+                    <li MayRequire="Ludeon.RimWorld.Odyssey">Grasslands</li>
+                </preferredBiomes>
+                <clustered>true</clustered>
+                <clusterRadius>30</clusterRadius>
             </li>
             <!-- Make them hostile to the PRC -->
             <li Class="FCP.Factions.FactionExtension_PermanentlyHostileTo">

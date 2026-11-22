@@ -77,4 +77,297 @@
         </definitions>
     </FCP.Core.CharacterDef>
 
+    <!-- Secretary of Agriculture Thomas Eckhart -->
+
+    <FCP.Core.CharacterDef>
+        <defName>FCP_Character_USA_Secretary_Eckhart</defName>
+        <pawnKind>FCP_Pawnkind_USA_Secretary_Eckhart</pawnKind>
+        <faction>FCP_Faction_USA</faction>
+        <xenotype>Baseliner</xenotype>
+        <definitions>
+            <li Class="FCP.Core.CharacterStoryDefinition">
+                <firstName>Thomas</firstName>
+                <lastName>Eckhart</lastName>
+                <nickname>Secretary Eckhart</nickname>
+                <gender>Male</gender>
+                <age>54</age>
+            </li>
+            <li Class="FCP.Core.CharacterAppearanceDefinition">
+                <hairColor>(70, 60, 50)</hairColor>
+                <hairDef>FCP_Hair_Clean_Cut</hairDef>
+                <beardDef>NoBeard</beardDef>
+                <headTypeDef>Male_AverageNormal</headTypeDef>
+                <bodyTypeDef>Male</bodyTypeDef>
+            </li>
+        </definitions>
+    </FCP.Core.CharacterDef>
+
+    <!-- General Braxton -->
+
+    <FCP.Core.CharacterDef>
+        <defName>FCP_Character_USA_General_Braxton</defName>
+        <pawnKind>FCP_Pawnkind_USA_General_Braxton</pawnKind>
+        <faction>FCP_Faction_USA</faction>
+        <xenotype>Baseliner</xenotype>
+        <definitions>
+            <li Class="FCP.Core.CharacterStoryDefinition">
+                <lastName>Braxton</lastName>
+                <nickname>General Braxton</nickname>
+                <age>58</age>
+            </li>
+            <li Class="FCP.Core.CharacterAppearanceDefinition">
+                <hairColor>(120, 115, 110)</hairColor>
+                <hairDef>FCP_Hair_Clean_Cut</hairDef>
+                <beardDef>NoBeard</beardDef>
+            </li>
+        </definitions>
+    </FCP.Core.CharacterDef>
+
+    <!-- General Rawlings -->
+
+    <FCP.Core.CharacterDef>
+        <defName>FCP_Character_USA_General_Rawlings</defName>
+        <pawnKind>FCP_Pawnkind_USA_General_Rawlings</pawnKind>
+        <faction>FCP_Faction_USA</faction>
+        <xenotype>Baseliner</xenotype>
+        <definitions>
+            <li Class="FCP.Core.CharacterStoryDefinition">
+                <lastName>Rawlings</lastName>
+                <nickname>General Rawlings</nickname>
+                <age>55</age>
+            </li>
+            <li Class="FCP.Core.CharacterAppearanceDefinition">
+                <hairColor>(90, 85, 80)</hairColor>
+                <hairDef>FCP_Hair_Clean_Cut</hairDef>
+                <beardDef>NoBeard</beardDef>
+            </li>
+        </definitions>
+    </FCP.Core.CharacterDef>
+
+    <!-- General Ellen Blackwell -->
+
+    <FCP.Core.CharacterDef>
+        <defName>FCP_Character_USA_General_Blackwell</defName>
+        <pawnKind>FCP_Pawnkind_USA_General_Blackwell</pawnKind>
+        <faction>FCP_Faction_USA</faction>
+        <xenotype>Baseliner</xenotype>
+        <definitions>
+            <li Class="FCP.Core.CharacterStoryDefinition">
+                <firstName>Ellen</firstName>
+                <lastName>Blackwell</lastName>
+                <nickname>General Blackwell</nickname>
+                <gender>Female</gender>
+                <age>53</age>
+            </li>
+            <li Class="FCP.Core.CharacterAppearanceDefinition">
+                <hairColor>(85, 60, 40)</hairColor>
+                <hairDef>FCP_Hair_Clean_Cut</hairDef>
+                <beardDef>NoBeard</beardDef>
+                <headTypeDef>Female_AverageNormal</headTypeDef>
+                <bodyTypeDef>Female</bodyTypeDef>
+            </li>
+        </definitions>
+    </FCP.Core.CharacterDef>
+
+    <!-- General Baker -->
+
+    <FCP.Core.CharacterDef>
+        <defName>FCP_Character_USA_General_Baker</defName>
+        <pawnKind>FCP_Pawnkind_USA_General_Baker</pawnKind>
+        <faction>FCP_Faction_USA</faction>
+        <xenotype>Baseliner</xenotype>
+        <definitions>
+            <li Class="FCP.Core.CharacterStoryDefinition">
+                <lastName>Baker</lastName>
+                <nickname>General Baker</nickname>
+                <age>59</age>
+            </li>
+            <li Class="FCP.Core.CharacterAppearanceDefinition">
+                <hairColor>(130, 125, 120)</hairColor>
+                <hairDef>FCP_Hair_Clean_Cut</hairDef>
+                <beardDef>NoBeard</beardDef>
+            </li>
+        </definitions>
+    </FCP.Core.CharacterDef>
+
+    <!-- General Williams -->
+
+    <FCP.Core.CharacterDef>
+        <defName>FCP_Character_USA_General_Williams</defName>
+        <pawnKind>FCP_Pawnkind_USA_General_Williams</pawnKind>
+        <faction>FCP_Faction_USA</faction>
+        <xenotype>Baseliner</xenotype>
+        <definitions>
+            <li Class="FCP.Core.CharacterStoryDefinition">
+                <lastName>Williams</lastName>
+                <nickname>General Williams</nickname>
+                <age>56</age>
+            </li>
+            <li Class="FCP.Core.CharacterAppearanceDefinition">
+                <hairColor>(40, 35, 30)</hairColor>
+                <hairDef>FCP_Hair_Clean_Cut</hairDef>
+                <beardDef>NoBeard</beardDef>
+            </li>
+        </definitions>
+    </FCP.Core.CharacterDef>
+
+    <!-- General Kelly -->
+
+    <FCP.Core.CharacterDef>
+        <defName>FCP_Character_USA_General_Kelly</defName>
+        <pawnKind>FCP_Pawnkind_USA_General_Kelly</pawnKind>
+        <faction>FCP_Faction_USA</faction>
+        <xenotype>Baseliner</xenotype>
+        <definitions>
+            <li Class="FCP.Core.CharacterStoryDefinition">
+                <lastName>Kelly</lastName>
+                <nickname>General Kelly</nickname>
+                <age>54</age>
+            </li>
+            <li Class="FCP.Core.CharacterAppearanceDefinition">
+                <hairColor>(100, 70, 50)</hairColor>
+                <hairDef>FCP_Hair_Clean_Cut</hairDef>
+                <beardDef>NoBeard</beardDef>
+            </li>
+        </definitions>
+    </FCP.Core.CharacterDef>
+
+    <!-- General McGowan -->
+
+    <FCP.Core.CharacterDef>
+        <defName>FCP_Character_USA_General_McGowan</defName>
+        <pawnKind>FCP_Pawnkind_USA_General_McGowan</pawnKind>
+        <faction>FCP_Faction_USA</faction>
+        <xenotype>Baseliner</xenotype>
+        <definitions>
+            <li Class="FCP.Core.CharacterStoryDefinition">
+                <lastName>McGowan</lastName>
+                <nickname>General McGowan</nickname>
+                <age>60</age>
+            </li>
+            <li Class="FCP.Core.CharacterAppearanceDefinition">
+                <hairColor>(140, 135, 130)</hairColor>
+                <hairDef>FCP_Hair_Clean_Cut</hairDef>
+                <beardDef>NoBeard</beardDef>
+            </li>
+        </definitions>
+    </FCP.Core.CharacterDef>
+
+    <!-- General Staggs -->
+
+    <FCP.Core.CharacterDef>
+        <defName>FCP_Character_USA_General_Staggs</defName>
+        <pawnKind>FCP_Pawnkind_USA_General_Staggs</pawnKind>
+        <faction>FCP_Faction_USA</faction>
+        <xenotype>Baseliner</xenotype>
+        <definitions>
+            <li Class="FCP.Core.CharacterStoryDefinition">
+                <lastName>Staggs</lastName>
+                <nickname>General Staggs</nickname>
+                <age>57</age>
+            </li>
+            <li Class="FCP.Core.CharacterAppearanceDefinition">
+                <hairColor>(60, 50, 40)</hairColor>
+                <hairDef>FCP_Hair_Clean_Cut</hairDef>
+                <beardDef>NoBeard</beardDef>
+            </li>
+        </definitions>
+    </FCP.Core.CharacterDef>
+
+    <!-- General Wood -->
+
+    <FCP.Core.CharacterDef>
+        <defName>FCP_Character_USA_General_Wood</defName>
+        <pawnKind>FCP_Pawnkind_USA_General_Wood</pawnKind>
+        <faction>FCP_Faction_USA</faction>
+        <xenotype>Baseliner</xenotype>
+        <definitions>
+            <li Class="FCP.Core.CharacterStoryDefinition">
+                <lastName>Wood</lastName>
+                <nickname>General Wood</nickname>
+                <age>61</age>
+            </li>
+            <li Class="FCP.Core.CharacterAppearanceDefinition">
+                <hairColor>(150, 145, 140)</hairColor>
+                <hairDef>FCP_Hair_Clean_Cut</hairDef>
+                <beardDef>NoBeard</beardDef>
+            </li>
+        </definitions>
+    </FCP.Core.CharacterDef>
+
+    <!-- Colonel Ellen Santiago -->
+
+    <FCP.Core.CharacterDef>
+        <defName>FCP_Character_USA_Colonel_Santiago</defName>
+        <pawnKind>FCP_Pawnkind_USA_Colonel_Santiago</pawnKind>
+        <faction>FCP_Faction_USA</faction>
+        <xenotype>Baseliner</xenotype>
+        <definitions>
+            <li Class="FCP.Core.CharacterStoryDefinition">
+                <firstName>Ellen</firstName>
+                <lastName>Santiago</lastName>
+                <nickname>Colonel Santiago</nickname>
+                <gender>Female</gender>
+                <age>46</age>
+            </li>
+            <li Class="FCP.Core.CharacterAppearanceDefinition">
+                <hairColor>(30, 25, 20)</hairColor>
+                <hairDef>FCP_Hair_Clean_Cut</hairDef>
+                <beardDef>NoBeard</beardDef>
+                <headTypeDef>Female_AverageNormal</headTypeDef>
+                <bodyTypeDef>Female</bodyTypeDef>
+            </li>
+        </definitions>
+    </FCP.Core.CharacterDef>
+
+    <!-- Major Darion Jones -->
+
+    <FCP.Core.CharacterDef>
+        <defName>FCP_Character_USA_Major_Jones</defName>
+        <pawnKind>FCP_Pawnkind_USA_Major_Jones</pawnKind>
+        <faction>FCP_Faction_USA</faction>
+        <xenotype>Baseliner</xenotype>
+        <definitions>
+            <li Class="FCP.Core.CharacterStoryDefinition">
+                <firstName>Darion</firstName>
+                <lastName>Jones</lastName>
+                <nickname>Major Jones</nickname>
+                <gender>Male</gender>
+                <age>41</age>
+            </li>
+            <li Class="FCP.Core.CharacterAppearanceDefinition">
+                <hairColor>(25, 20, 18)</hairColor>
+                <hairDef>FCP_Hair_Clean_Cut</hairDef>
+                <beardDef>NoBeard</beardDef>
+                <headTypeDef>Male_AverageNormal</headTypeDef>
+                <bodyTypeDef>Male</bodyTypeDef>
+            </li>
+        </definitions>
+    </FCP.Core.CharacterDef>
+
+    <!-- Captain Roger Maxson -->
+
+    <FCP.Core.CharacterDef>
+        <defName>FCP_Character_USA_Captain_Maxson</defName>
+        <pawnKind>FCP_Pawnkind_USA_Captain_Maxson</pawnKind>
+        <faction>FCP_Faction_USA</faction>
+        <xenotype>Baseliner</xenotype>
+        <definitions>
+            <li Class="FCP.Core.CharacterStoryDefinition">
+                <firstName>Roger</firstName>
+                <lastName>Maxson</lastName>
+                <nickname>Captain Maxson</nickname>
+                <gender>Male</gender>
+                <age>38</age>
+            </li>
+            <li Class="FCP.Core.CharacterAppearanceDefinition">
+                <hairColor>(90, 70, 50)</hairColor>
+                <hairDef>FCP_Hair_Clean_Cut</hairDef>
+                <beardDef>NoBeard</beardDef>
+                <headTypeDef>Male_AverageNormal</headTypeDef>
+                <bodyTypeDef>Male</bodyTypeDef>
+            </li>
+        </definitions>
+    </FCP.Core.CharacterDef>
+
 </Defs>

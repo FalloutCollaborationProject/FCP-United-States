@@ -73,4 +73,409 @@
         <possessions />
     </BackstoryDef>
 
+    <!-- Secretary of Agriculture Thomas Eckhart -->
+
+    <BackstoryDef>
+        <defName>FCP_Backstory_USA_Secretary_Eckhart</defName>
+        <identifier>FCP_Backstory_USA_Secretary_Eckhart</identifier>
+        <slot>Adulthood</slot>
+        <title>Secretary of Agriculture</title>
+        <titleShort>Secretary</titleShort>
+        <description>Ran the Department of Agriculture on paper and spent most of the job in closed-door meetings that had nothing to do with crops. Knew exactly which bunkers had room for whom when the end came, and made sure one of those seats was spoken for.</description>
+        <skillGains>
+            <Social>5</Social>
+            <Intellectual>4</Intellectual>
+        </skillGains>
+        <workDisables>None</workDisables>
+        <requiredWorkTags>None</requiredWorkTags>
+        <spawnCategories>
+            <li>FCP_Backstory_USA_Secretary_Eckhart</li>
+        </spawnCategories>
+        <bodyTypeFemale>Female</bodyTypeFemale>
+        <bodyTypeMale>Male</bodyTypeMale>
+        <possessions />
+    </BackstoryDef>
+
+    <!-- General Braxton -->
+
+    <BackstoryDef>
+        <defName>FCP_Backstory_USA_General_Braxton</defName>
+        <identifier>FCP_Backstory_USA_General_Braxton</identifier>
+        <slot>Adulthood</slot>
+        <title>Army Research Director</title>
+        <titleShort>General</titleShort>
+        <description>Oversaw weapons and materials research for the Army, signing off on prototype programs that never made the evening news. Had a habit of walking through test labs unannounced to see whether the budget was going where the reports said.</description>
+        <skillGains>
+            <Intellectual>5</Intellectual>
+            <Shooting>2</Shooting>
+            <Social>2</Social>
+        </skillGains>
+        <workDisables>None</workDisables>
+        <requiredWorkTags>Violent</requiredWorkTags>
+        <spawnCategories>
+            <li>FCP_Backstory_USA_General_Braxton</li>
+        </spawnCategories>
+        <bodyTypeFemale>Female</bodyTypeFemale>
+        <bodyTypeMale>Male</bodyTypeMale>
+        <possessions />
+    </BackstoryDef>
+
+    <!-- General Rawlings -->
+
+    <BackstoryDef>
+        <defName>FCP_Backstory_USA_General_Rawlings</defName>
+        <identifier>FCP_Backstory_USA_General_Rawlings</identifier>
+        <slot>Adulthood</slot>
+        <title>Armored Division Commander</title>
+        <titleShort>General</titleShort>
+        <description>Commanded an armored division along the Canadian border during the annexation, moving tanks and power armor columns through country the maps barely covered. Never lost a convoy to weather or the enemy, and reminded subordinates of it often.</description>
+        <skillGains>
+            <Shooting>4</Shooting>
+            <Social>3</Social>
+            <Intellectual>2</Intellectual>
+        </skillGains>
+        <workDisables>None</workDisables>
+        <requiredWorkTags>Violent</requiredWorkTags>
+        <spawnCategories>
+            <li>FCP_Backstory_USA_General_Rawlings</li>
+        </spawnCategories>
+        <bodyTypeFemale>Female</bodyTypeFemale>
+        <bodyTypeMale>Male</bodyTypeMale>
+        <possessions />
+    </BackstoryDef>
+
+    <!-- General Ellen Blackwell -->
+
+    <BackstoryDef>
+        <defName>FCP_Backstory_USA_General_Blackwell</defName>
+        <identifier>FCP_Backstory_USA_General_Blackwell</identifier>
+        <slot>Adulthood</slot>
+        <title>Deputy Chief of Staff</title>
+        <titleShort>General</titleShort>
+        <description>Worked the Pentagon side of the war, turning grand strategy into troop rotations, supply quotas and casualty projections. Saw the numbers from Anchorage every morning and stopped believing the war could be won long before saying so out loud.</description>
+        <skillGains>
+            <Intellectual>4</Intellectual>
+            <Social>4</Social>
+            <Shooting>1</Shooting>
+        </skillGains>
+        <workDisables>None</workDisables>
+        <requiredWorkTags>Violent</requiredWorkTags>
+        <spawnCategories>
+            <li>FCP_Backstory_USA_General_Blackwell</li>
+        </spawnCategories>
+        <bodyTypeFemale>Female</bodyTypeFemale>
+        <bodyTypeMale>Male</bodyTypeMale>
+        <possessions />
+    </BackstoryDef>
+
+    <!-- General Baker -->
+
+    <BackstoryDef>
+        <defName>FCP_Backstory_USA_General_Baker</defName>
+        <identifier>FCP_Backstory_USA_General_Baker</identifier>
+        <slot>Adulthood</slot>
+        <title>Quartermaster General</title>
+        <titleShort>General</titleShort>
+        <description>Kept the Army fed, fueled and armed while rationing tightened back home. Fought a second war against shortages, hoarders and contractors who billed for twice what they delivered.</description>
+        <skillGains>
+            <Intellectual>4</Intellectual>
+            <Social>3</Social>
+            <Crafting>2</Crafting>
+        </skillGains>
+        <workDisables>None</workDisables>
+        <requiredWorkTags>Violent</requiredWorkTags>
+        <spawnCategories>
+            <li>FCP_Backstory_USA_General_Baker</li>
+        </spawnCategories>
+        <bodyTypeFemale>Female</bodyTypeFemale>
+        <bodyTypeMale>Male</bodyTypeMale>
+        <possessions />
+    </BackstoryDef>
+
+    <!-- General Williams -->
+
+    <BackstoryDef>
+        <defName>FCP_Backstory_USA_General_Williams</defName>
+        <identifier>FCP_Backstory_USA_General_Williams</identifier>
+        <slot>Adulthood</slot>
+        <title>Infantry Division Commander</title>
+        <titleShort>General</titleShort>
+        <description>Rose from a rifle platoon to command an infantry division, and still slept in a tent when the troops did. Spent the last years of the war rotating fresh divisions into Alaska and burying too many of them.</description>
+        <skillGains>
+            <Shooting>5</Shooting>
+            <Melee>2</Melee>
+            <Social>2</Social>
+        </skillGains>
+        <workDisables>None</workDisables>
+        <requiredWorkTags>Violent</requiredWorkTags>
+        <spawnCategories>
+            <li>FCP_Backstory_USA_General_Williams</li>
+        </spawnCategories>
+        <bodyTypeFemale>Female</bodyTypeFemale>
+        <bodyTypeMale>Male</bodyTypeMale>
+        <possessions />
+    </BackstoryDef>
+
+    <!-- General Kelly -->
+
+    <BackstoryDef>
+        <defName>FCP_Backstory_USA_General_Kelly</defName>
+        <identifier>FCP_Backstory_USA_General_Kelly</identifier>
+        <slot>Adulthood</slot>
+        <title>Military Intelligence Chief</title>
+        <titleShort>General</titleShort>
+        <description>Ran military intelligence for the Pacific theater, reading intercepted Chinese traffic before breakfast. Trusted nobody fully, colleagues included, which kept the job and cost every friendship.</description>
+        <skillGains>
+            <Intellectual>5</Intellectual>
+            <Social>3</Social>
+        </skillGains>
+        <workDisables>None</workDisables>
+        <requiredWorkTags>Violent</requiredWorkTags>
+        <spawnCategories>
+            <li>FCP_Backstory_USA_General_Kelly</li>
+        </spawnCategories>
+        <bodyTypeFemale>Female</bodyTypeFemale>
+        <bodyTypeMale>Male</bodyTypeMale>
+        <possessions />
+    </BackstoryDef>
+
+    <!-- General McGowan -->
+
+    <BackstoryDef>
+        <defName>FCP_Backstory_USA_General_McGowan</defName>
+        <identifier>FCP_Backstory_USA_General_McGowan</identifier>
+        <slot>Adulthood</slot>
+        <title>Strategic Missile Commander</title>
+        <titleShort>General</titleShort>
+        <description>Held a seat in the chain of command for the nation's missile silos, running launch drills until the crews could do them asleep. Knew better than almost anyone how short the warning would be when it came.</description>
+        <skillGains>
+            <Intellectual>4</Intellectual>
+            <Shooting>3</Shooting>
+            <Social>2</Social>
+        </skillGains>
+        <workDisables>None</workDisables>
+        <requiredWorkTags>Violent</requiredWorkTags>
+        <spawnCategories>
+            <li>FCP_Backstory_USA_General_McGowan</li>
+        </spawnCategories>
+        <bodyTypeFemale>Female</bodyTypeFemale>
+        <bodyTypeMale>Male</bodyTypeMale>
+        <possessions />
+    </BackstoryDef>
+
+    <!-- General Staggs -->
+
+    <BackstoryDef>
+        <defName>FCP_Backstory_USA_General_Staggs</defName>
+        <identifier>FCP_Backstory_USA_General_Staggs</identifier>
+        <slot>Adulthood</slot>
+        <title>Homeland Defense Commander</title>
+        <titleShort>General</titleShort>
+        <description>Commanded troops on American soil during the food riots, putting soldiers on street corners and checkpoints on the interstates. Called it keeping the peace. Plenty of civilians called it something else.</description>
+        <skillGains>
+            <Shooting>4</Shooting>
+            <Social>3</Social>
+            <Melee>2</Melee>
+        </skillGains>
+        <workDisables>None</workDisables>
+        <requiredWorkTags>Violent</requiredWorkTags>
+        <spawnCategories>
+            <li>FCP_Backstory_USA_General_Staggs</li>
+        </spawnCategories>
+        <bodyTypeFemale>Female</bodyTypeFemale>
+        <bodyTypeMale>Male</bodyTypeMale>
+        <possessions />
+    </BackstoryDef>
+
+    <!-- General Wood -->
+
+    <BackstoryDef>
+        <defName>FCP_Backstory_USA_General_Wood</defName>
+        <identifier>FCP_Backstory_USA_General_Wood</identifier>
+        <slot>Adulthood</slot>
+        <title>Corps of Engineers Commander</title>
+        <titleShort>General</titleShort>
+        <description>Led the Army Corps of Engineers through the war years, building airstrips in Alaska, fortifying the coastlines and digging shelters faster than Vault-Tec could sell them. Preferred blueprints to briefings.</description>
+        <skillGains>
+            <Construction>5</Construction>
+            <Intellectual>3</Intellectual>
+            <Shooting>2</Shooting>
+        </skillGains>
+        <workDisables>None</workDisables>
+        <requiredWorkTags>Violent</requiredWorkTags>
+        <spawnCategories>
+            <li>FCP_Backstory_USA_General_Wood</li>
+        </spawnCategories>
+        <bodyTypeFemale>Female</bodyTypeFemale>
+        <bodyTypeMale>Male</bodyTypeMale>
+        <possessions />
+    </BackstoryDef>
+
+    <!-- Colonel Ellen Santiago -->
+
+    <BackstoryDef>
+        <defName>FCP_Backstory_USA_Colonel_Santiago</defName>
+        <identifier>FCP_Backstory_USA_Colonel_Santiago</identifier>
+        <slot>Adulthood</slot>
+        <title>Bunker Security Commander</title>
+        <titleShort>Colonel</titleShort>
+        <description>Commanded the military detail guarding a classified continuity of government site in Appalachia, the kind of posting nobody was supposed to know existed. Followed orders without asking who wrote them, which was exactly why the posting was hers.</description>
+        <skillGains>
+            <Shooting>4</Shooting>
+            <Social>3</Social>
+            <Intellectual>2</Intellectual>
+        </skillGains>
+        <workDisables>None</workDisables>
+        <requiredWorkTags>Violent</requiredWorkTags>
+        <spawnCategories>
+            <li>FCP_Backstory_USA_Colonel_Santiago</li>
+        </spawnCategories>
+        <bodyTypeFemale>Female</bodyTypeFemale>
+        <bodyTypeMale>Male</bodyTypeMale>
+        <possessions />
+    </BackstoryDef>
+
+    <!-- Major Darion Jones -->
+
+    <BackstoryDef>
+        <defName>FCP_Backstory_USA_Major_Jones</defName>
+        <identifier>FCP_Backstory_USA_Major_Jones</identifier>
+        <slot>Adulthood</slot>
+        <title>Army Garrison Officer</title>
+        <titleShort>Major</titleShort>
+        <description>Ran a garrison in the Appalachian hills, training recruits and reading orders that grew stranger every month. Started keeping private notes on what the brass was really up to, just in case anyone ever asked.</description>
+        <skillGains>
+            <Shooting>3</Shooting>
+            <Social>3</Social>
+            <Intellectual>3</Intellectual>
+        </skillGains>
+        <workDisables>None</workDisables>
+        <requiredWorkTags>Violent</requiredWorkTags>
+        <spawnCategories>
+            <li>FCP_Backstory_USA_Major_Jones</li>
+        </spawnCategories>
+        <bodyTypeFemale>Female</bodyTypeFemale>
+        <bodyTypeMale>Male</bodyTypeMale>
+        <possessions />
+    </BackstoryDef>
+
+    <!-- Captain Roger Maxson -->
+
+    <BackstoryDef>
+        <defName>FCP_Backstory_USA_Captain_Maxson</defName>
+        <identifier>FCP_Backstory_USA_Captain_Maxson</identifier>
+        <slot>Adulthood</slot>
+        <title>Mariposa Security Officer</title>
+        <titleShort>Captain</titleShort>
+        <description>Commanded the security detachment at Mariposa Military Base, where the research staff worked on something called the Forced Evolutionary Virus. Once the scientists started talking about what was really happening to the test subjects, the questions began, and the Army did not want them asked.</description>
+        <skillGains>
+            <Shooting>5</Shooting>
+            <Social>3</Social>
+            <Melee>1</Melee>
+        </skillGains>
+        <workDisables>None</workDisables>
+        <requiredWorkTags>Violent</requiredWorkTags>
+        <spawnCategories>
+            <li>FCP_Backstory_USA_Captain_Maxson</li>
+        </spawnCategories>
+        <bodyTypeFemale>Female</bodyTypeFemale>
+        <bodyTypeMale>Male</bodyTypeMale>
+        <possessions />
+    </BackstoryDef>
+
+    <!--__________ Unique Kind Backstories __________-->
+
+    <!-- Army Combat Engineer -->
+
+    <BackstoryDef>
+        <defName>FCP_Backstory_USA_Engineer_Combat</defName>
+        <identifier>FCP_Backstory_USA_Engineer_Combat</identifier>
+        <slot>Adulthood</slot>
+        <title>Army Combat Engineer</title>
+        <titleShort>Engineer</titleShort>
+        <description>Built bridges under fire, cleared minefields by hand and blew up anything the Army wanted gone. Learned to work fast, because the enemy usually knew where the engineers were.</description>
+        <skillGains>
+            <Construction>5</Construction>
+            <Crafting>3</Crafting>
+            <Shooting>1</Shooting>
+        </skillGains>
+        <workDisables>None</workDisables>
+        <requiredWorkTags>Violent</requiredWorkTags>
+        <spawnCategories>
+            <li>FCP_Backstory_USA_Engineer</li>
+        </spawnCategories>
+        <bodyTypeFemale>Female</bodyTypeFemale>
+        <bodyTypeMale>Male</bodyTypeMale>
+        <possessions />
+    </BackstoryDef>
+
+    <!-- Army Construction Engineer -->
+
+    <BackstoryDef>
+        <defName>FCP_Backstory_USA_Engineer_Construction</defName>
+        <identifier>FCP_Backstory_USA_Engineer_Construction</identifier>
+        <slot>Adulthood</slot>
+        <title>Army Construction Engineer</title>
+        <titleShort>Engineer</titleShort>
+        <description>Poured concrete for missile silos, field hospitals and command bunkers across the country. Could read a blueprint faster than most people could read a newspaper.</description>
+        <skillGains>
+            <Construction>6</Construction>
+            <Intellectual>2</Intellectual>
+        </skillGains>
+        <workDisables>None</workDisables>
+        <requiredWorkTags>None</requiredWorkTags>
+        <spawnCategories>
+            <li>FCP_Backstory_USA_Engineer</li>
+        </spawnCategories>
+        <bodyTypeFemale>Female</bodyTypeFemale>
+        <bodyTypeMale>Male</bodyTypeMale>
+        <possessions />
+    </BackstoryDef>
+
+    <!-- Revenue Agent -->
+
+    <BackstoryDef>
+        <defName>FCP_Backstory_USA_Tax_Collector_Revenue_Agent</defName>
+        <identifier>FCP_Backstory_USA_Tax_Collector_Revenue_Agent</identifier>
+        <slot>Adulthood</slot>
+        <title>Revenue Agent</title>
+        <titleShort>Revenue Agent</titleShort>
+        <description>Collected federal taxes during the war years, when every family owed and few could pay. Learned to knock on doors with a soldier standing behind and a ledger in hand.</description>
+        <skillGains>
+            <Social>5</Social>
+            <Intellectual>3</Intellectual>
+        </skillGains>
+        <workDisables>None</workDisables>
+        <requiredWorkTags>None</requiredWorkTags>
+        <spawnCategories>
+            <li>FCP_Backstory_USA_Tax_Collector</li>
+        </spawnCategories>
+        <bodyTypeFemale>Female</bodyTypeFemale>
+        <bodyTypeMale>Male</bodyTypeMale>
+        <possessions />
+    </BackstoryDef>
+
+    <!-- War Bond Collector -->
+
+    <BackstoryDef>
+        <defName>FCP_Backstory_USA_Tax_Collector_War_Bond</defName>
+        <identifier>FCP_Backstory_USA_Tax_Collector_War_Bond</identifier>
+        <slot>Adulthood</slot>
+        <title>War Bond Collector</title>
+        <titleShort>Bond Collector</titleShort>
+        <description>Went town to town collecting on war bond pledges and the new emergency levies. Patriotic speeches got the first payment. Threats got the rest.</description>
+        <skillGains>
+            <Social>6</Social>
+            <Intellectual>1</Intellectual>
+        </skillGains>
+        <workDisables>None</workDisables>
+        <requiredWorkTags>None</requiredWorkTags>
+        <spawnCategories>
+            <li>FCP_Backstory_USA_Tax_Collector</li>
+        </spawnCategories>
+        <bodyTypeFemale>Female</bodyTypeFemale>
+        <bodyTypeMale>Male</bodyTypeMale>
+        <possessions />
+    </BackstoryDef>
+
 </Defs>

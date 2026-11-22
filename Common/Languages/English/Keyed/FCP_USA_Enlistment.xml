@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+	<!--__________ United States Enlistment __________-->
+
+	<FCP_USA_Enlist_Letter_Title>Welcome to the Army</FCP_USA_Enlist_Letter_Title>
+	<FCP_USA_Enlist_Letter_Label>U.S. Army Recruitment</FCP_USA_Enlist_Letter_Label>
+	<FCP_USA_Enlist_Button_Label>Enlist with the U.S. Army</FCP_USA_Enlist_Button_Label>
+	<FCP_USA_Enlist_Button_Desc>Sign up to serve the United States of America. Uncle Sam pays in dollars, feeds his soldiers, and expects them to fight the Reds wherever they turn up.</FCP_USA_Enlist_Button_Desc>
+	<FCP_USA_Enlist_Requrements_Not_Satisfied>The recruiting office won't take you yet. Improve your standing with the United States first.</FCP_USA_Enlist_Requrements_Not_Satisfied>
+	<FCP_USA_Enlisted_To_Hostile_Faction>{0} won't enlist with a faction your colony is at war with.</FCP_USA_Enlisted_To_Hostile_Faction>
+	<FCP_USA_Enlisted_With_Key>Enlisted with the U.S. Army</FCP_USA_Enlisted_With_Key>
+
+	<!-- Missions -->
+
+	<FCP_USA_Missions_Label>Field Orders</FCP_USA_Missions_Label>
+	<FCP_USA_Missions_Desc>Take orders from command and collect your bonus once the job is done.</FCP_USA_Missions_Desc>
+	<FCP_USA_Menu_Missions_Desc>Orders currently posted by command.</FCP_USA_Menu_Missions_Desc>
+	<FCP_USA_Menu_Missions_Select_Quest>Select Orders</FCP_USA_Menu_Missions_Select_Quest>
+	<FCP_USA_Menu_Missions_Start_Quest>Accept</FCP_USA_Menu_Missions_Start_Quest>
+	<FCP_USA_Menu_Missions_Collect_Bounty>Collect Bonus</FCP_USA_Menu_Missions_Collect_Bounty>
+
+	<!-- Salary -->
+
+	<FCP_USA_Salary_Label>Army Pay</FCP_USA_Salary_Label>
+	<FCP_USA_Salary_Desc>Regular pay in U.S. dollars, sent out every two weeks like clockwork.</FCP_USA_Salary_Desc>
+
+	<!-- Provisions -->
+
+	<FCP_USA_Provisions_Label>Field Rations</FCP_USA_Provisions_Label>
+	<FCP_USA_Provisions_Desc>Request a shipment of Army ration crates.</FCP_USA_Provisions_Desc>
+	<FCP_USA_Provisions_Label_Standard_Issue>Standard Issue</FCP_USA_Provisions_Label_Standard_Issue>
+	<FCP_USA_Provisions_Desc_Standard_Issue>Request crates of standard issue weapons and uniforms from the quartermaster.</FCP_USA_Provisions_Desc_Standard_Issue>
+
+	<!-- Storage -->
+
+	<FCP_USA_Storage_Label>Army Depot</FCP_USA_Storage_Label>
+	<FCP_USA_Storage_Desc>Store and withdraw goods from the nearest Army supply depot.</FCP_USA_Storage_Desc>
+
+	<!-- Work Options -->
+
+	<FCP_USA_Hospital_Label>Army Hospital</FCP_USA_Hospital_Label>
+	<FCP_USA_Hospital_Desc>Check caravan members into an Army field hospital, where medics treat their wounds and help them shake off disease.</FCP_USA_Hospital_Desc>
+	<FCP_USA_Medical_Training_Label>Combat Medic Course</FCP_USA_Medical_Training_Label>
+	<FCP_USA_Medical_Training_Desc>Train alongside Army medics. Builds Medicine skill over time.</FCP_USA_Medical_Training_Desc>
+	<FCP_USA_Shooting_Training_Label>Rifle Range</FCP_USA_Shooting_Training_Label>
+	<FCP_USA_Shooting_Training_Desc>Put rounds downrange under a drill sergeant's eye. Builds Shooting skill over time.</FCP_USA_Shooting_Training_Desc>
+	<FCP_USA_Survival_Training_Label>Engineer Detail</FCP_USA_Survival_Training_Label>
+	<FCP_USA_Survival_Training_Desc>Dig, build, cook and farm with the Army's support units. Builds Construction, Cooking, Crafting and Plants skill over time.</FCP_USA_Survival_Training_Desc>
+
+	<!-- Turn In -->
+
+	<FCP_USA_Turn_In_Label>Turn In Prisoners</FCP_USA_Turn_In_Label>
+	<FCP_USA_Turn_In_Desc>Hand captured enemies of the United States over to the military police for a reward.</FCP_USA_Turn_In_Desc>
+	<FCP_USA_Turn_In_Trader_Name>U.S. Military Police</FCP_USA_Turn_In_Trader_Name>
+
+	<!-- Resign -->
+
+	<FCP_USA_Resign_Menu_Text>Resigning ends your service with the U.S. Army immediately. Are you sure?</FCP_USA_Resign_Menu_Text>
+	<FCP_USA_Resign_Letter_Title>Discharged</FCP_USA_Resign_Letter_Title>
+	<FCP_USA_Resign_Letter_Label>U.S. Army Command</FCP_USA_Resign_Letter_Label>
+	<FCP_USA_Resign_Button_Label>Resign</FCP_USA_Resign_Button_Label>
+	<FCP_USA_Resign_Button_Desc>Leave the Army. Command won't take it well.</FCP_USA_Resign_Button_Desc>
+
+	<!-- Kicked Out -->
+
+	<FCP_USA_Kick_Out_Letter_Title>Dishonorable Discharge</FCP_USA_Kick_Out_Letter_Title>
+	<FCP_USA_Kick_Out_Label_Title>U.S. Army Command</FCP_USA_Kick_Out_Label_Title>
+
+	<!-- Reinforcements -->
+
+	<FCP_USA_Reinforcements_Button_Label>Request Support</FCP_USA_Reinforcements_Button_Label>
+	<FCP_USA_Reinforcements_Button_Desc>Radio command for a squad of U.S. troops to help against a nearby threat, at a cost to your standing.</FCP_USA_Reinforcements_Button_Desc>
+
+</LanguageData>

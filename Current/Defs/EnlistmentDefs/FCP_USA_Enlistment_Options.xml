@@ -20,7 +20,7 @@
         <enlistButtonDescKey>FCP_USA_Enlist_Button_Desc</enlistButtonDescKey>
         <enlistRequrementsNotSatisfiedKey>FCP_USA_Enlist_Requrements_Not_Satisfied</enlistRequrementsNotSatisfiedKey>
         <enlistedToHostileFactionKey>FCP_USA_Enlisted_To_Hostile_Faction</enlistedToHostileFactionKey>
-        <enlistButtonIconTexPath>Things/UI/Enlisted/FCP_USA_Enlist</enlistButtonIconTexPath>
+        <enlistButtonIconTexPath>UI/Buttons/MainButtons/Factions</enlistButtonIconTexPath>
         <enlistedSoundDef>FCP_Sound_Card_Use</enlistedSoundDef>
         <enlistedWithKey>FCP_USA_Enlisted_With_Key</enlistedWithKey>
 
@@ -29,8 +29,8 @@
         <missionsAreEnabled>true</missionsAreEnabled>
         <missionsLabelKey>FCP_USA_Missions_Label</missionsLabelKey>
         <missionsDescKey>FCP_USA_Missions_Desc</missionsDescKey>
-        <missionsButtonIconTexPath>Things/UI/Enlisted/FCP_USA_Missions</missionsButtonIconTexPath>
-        <missionsBackgroundMenuTexPath>Things/UI/Enlisted/FCP_USA_Missions</missionsBackgroundMenuTexPath>
+        <missionsButtonIconTexPath>UI/Buttons/MainButtons/History</missionsButtonIconTexPath>
+        <missionsBackgroundMenuTexPath>UI/Buttons/MainButtons/History</missionsBackgroundMenuTexPath>
         <missionsMenuAmbientSoundDef>FCP_Sound_RitualSustainer_YankeeDoodle</missionsMenuAmbientSoundDef>
         <missionsMenuDescriptionKey>FCP_USA_Menu_Missions_Desc</missionsMenuDescriptionKey>
         <missionsMenuSelectQuestKey>FCP_USA_Menu_Missions_Select_Quest</missionsMenuSelectQuestKey>
@@ -44,7 +44,7 @@
         <salaryDef>FCP_Currency_USA_Pre_War_Dollar</salaryDef>
         <salaryLabelKey>FCP_USA_Salary_Label</salaryLabelKey>
         <salaryDescKey>FCP_USA_Salary_Desc</salaryDescKey>
-        <salaryButtonIconTexPath>Things/UI/Enlisted/FCP_USA_Salary</salaryButtonIconTexPath>
+        <salaryButtonIconTexPath>Things/Items/Currencies/FCP_USA_Dollar_Currency/FCP_USA_Dollar_Currency_c</salaryButtonIconTexPath>
         <salaryRange>12000~25000</salaryRange>
         <salaryPeriodDays>14</salaryPeriodDays>
 
@@ -54,7 +54,7 @@
             <li>
                 <provisionsLabelKey>FCP_USA_Provisions_Label</provisionsLabelKey>
                 <provisionsDescKey>FCP_USA_Provisions_Desc</provisionsDescKey>
-                <provisionsButtonIconTexPath>Things/UI/Enlisted/FCP_USA_Provisions</provisionsButtonIconTexPath>
+                <provisionsButtonIconTexPath>Things/Items/USA_Crates/FCP_USA_Food_Crate</provisionsButtonIconTexPath>
                 <provisions>
                     <li>
                         <thing>FCP_Item_USA_Food_Crate</thing>
@@ -66,7 +66,7 @@
             <li>
                 <provisionsLabelKey>FCP_USA_Provisions_Label_Standard_Issue</provisionsLabelKey>
                 <provisionsDescKey>FCP_USA_Provisions_Desc_Standard_Issue</provisionsDescKey>
-                <provisionsButtonIconTexPath>Things/UI/Enlisted/FCP_USA_Standard_Issue</provisionsButtonIconTexPath>
+                <provisionsButtonIconTexPath>Things/Items/USA_Crates/FCP_USA_Weapon_Crate</provisionsButtonIconTexPath>
                 <provisions>
                     <li>
                         <thing>FCP_Item_USA_Standard_Weapon_Crate</thing>
@@ -86,7 +86,7 @@
         <storageIsEnabled>true</storageIsEnabled>
         <storageLabelKey>FCP_USA_Storage_Label</storageLabelKey>
         <storageDescKey>FCP_USA_Storage_Desc</storageDescKey>
-        <storageButtonIconTexPath>Things/UI/Enlisted/FCP_USA_Storage</storageButtonIconTexPath>
+        <storageButtonIconTexPath>UI/Icons/ThingCategories/ResourcesRaw</storageButtonIconTexPath>
 
         <!-- Work Options -->
 
@@ -95,7 +95,7 @@
             <li>
                 <workLabelKey>FCP_USA_Hospital_Label</workLabelKey>
                 <workDescKey>FCP_USA_Hospital_Desc</workDescKey>
-                <workButtonIconTexPath>Things/UI/Enlisted/FCP_USA_Hospital</workButtonIconTexPath>
+                <workButtonIconTexPath>UI/Icons/ThingCategories/Medicine</workButtonIconTexPath>
                 <additionalRestFall>0.25</additionalRestFall>
                 <tendCaravanMembersEveryTicks>600</tendCaravanMembersEveryTicks>
                 <medicinesToTend>
@@ -106,7 +106,7 @@
             <li>
                 <workLabelKey>FCP_USA_Medical_Training_Label</workLabelKey>
                 <workDescKey>FCP_USA_Medical_Training_Desc</workDescKey>
-                <workButtonIconTexPath>Things/UI/Enlisted/FCP_USA_Training_Care</workButtonIconTexPath>
+                <workButtonIconTexPath>UI/Icons/Trainables/Rescue</workButtonIconTexPath>
                 <experienceGainsPerHour>
                     <Medicine>500</Medicine>
                 </experienceGainsPerHour>
@@ -115,7 +115,7 @@
             <li>
                 <workLabelKey>FCP_USA_Shooting_Training_Label</workLabelKey>
                 <workDescKey>FCP_USA_Shooting_Training_Desc</workDescKey>
-                <workButtonIconTexPath>Things/UI/Enlisted/FCP_USA_Training_Combat</workButtonIconTexPath>
+                <workButtonIconTexPath>UI/Icons/PawnHostility</workButtonIconTexPath>
                 <experienceGainsPerHour>
                     <Shooting>500</Shooting>
                 </experienceGainsPerHour>
@@ -124,7 +124,7 @@
             <li>
                 <workLabelKey>FCP_USA_Survival_Training_Label</workLabelKey>
                 <workDescKey>FCP_USA_Survival_Training_Desc</workDescKey>
-                <workButtonIconTexPath>Things/UI/Enlisted/FCP_USA_Survival_Training</workButtonIconTexPath>
+                <workButtonIconTexPath>UI/Icons/ThingCategories/PlantFoodRaw</workButtonIconTexPath>
                 <experienceGainsPerHour>
                     <Construction>350</Construction>
                     <Cooking>350</Cooking>
@@ -140,7 +140,7 @@
         <turnInIsEnabled>true</turnInIsEnabled>
         <turnInLabelKey>FCP_USA_Turn_In_Label</turnInLabelKey>
         <turnInDescKey>FCP_USA_Turn_In_Desc</turnInDescKey>
-        <turnInButtonIconTexPath>Things/UI/Enlisted/FCP_Turn_In</turnInButtonIconTexPath>
+        <turnInButtonIconTexPath>UI/Issues/SlaveTrading</turnInButtonIconTexPath>
         <turnInTraderKind>FCP_Caravan_USA_Prisoner_Exchange</turnInTraderKind>
         <turnInRefreshSilverInDays>7</turnInRefreshSilverInDays>
         <turnInTraderNameKey>FCP_USA_Turn_In_Trader_Name</turnInTraderNameKey>
@@ -157,7 +157,7 @@
         <resignLetterLabelKey>FCP_USA_Resign_Letter_Label</resignLetterLabelKey>
         <resignButtonLabelKey>FCP_USA_Resign_Button_Label</resignButtonLabelKey>
         <resignButtonDescKey>FCP_USA_Resign_Button_Desc</resignButtonDescKey>
-        <resignButtonIconTexPath>Things/UI/Enlisted/FCP_USA_Resign</resignButtonIconTexPath>
+        <resignButtonIconTexPath>UI/Designators/Cancel</resignButtonIconTexPath>
 
         <!-- Kicked Out Options -->
 
@@ -169,7 +169,7 @@
         <reinforcementsAreEnabled>true</reinforcementsAreEnabled>
         <reinforcementsButtonLabelKey>FCP_USA_Reinforcements_Button_Label</reinforcementsButtonLabelKey>
         <reinforcementsButtonDescKey>FCP_USA_Reinforcements_Button_Desc</reinforcementsButtonDescKey>
-        <reinforcementsButtonIconTexPath>Things/UI/Enlisted/FCP_USA_Call_Reinforcements</reinforcementsButtonIconTexPath>
+        <reinforcementsButtonIconTexPath>UI/Commands/Draft</reinforcementsButtonIconTexPath>
         <reinforcementCallGoodwillCost>-5</reinforcementCallGoodwillCost>
         <reinforcementCallCooldownTicks>50000</reinforcementCallCooldownTicks>
         <reinforcementOptions>

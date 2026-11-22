@@ -255,7 +255,7 @@
 
             <!--__ Prisoners __-->
 
-            <li Class="FCP.Core.StockGenerator_PawnsWithXenotype" MayRequire="Rick.FCP.China">
+            <li Class="FCP.Core.StockGenerator_PawnsWithXenotype" MayRequire="Rick.FCP.PRC">
                 <ignoreIdeoRequirements>true</ignoreIdeoRequirements>
                 <respectPopulationIntent>false</respectPopulationIntent>
                 <countRange>2~5</countRange>
