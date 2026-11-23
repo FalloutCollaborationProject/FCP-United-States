@@ -38,7 +38,7 @@
     <ResearchProjectDef ParentName="FCP_Pre_War_Military_Research_Base">
         <defName>FCP_Research_USA_Standard_Infantry_Gear</defName>
         <label>Holotape File: Standard Infantry Gear</label>
-        <description>Equip the United States Army with regulation uniforms gear and weapons, ensuring every soldier is prepared for service at home and abroad in defense of American interests.</description>
+        <description>Regulation Army uniforms, combat armor and the alloy steel rifles and pistols that go with them.</description>
         <baseCost>1000</baseCost>
         <researchViewX>2.00</researchViewX>
         <researchViewY>1.00</researchViewY>
@@ -49,7 +49,7 @@
     <ResearchProjectDef ParentName="FCP_Pre_War_Military_Research_Base">
         <defName>FCP_Research_USA_Infantry_Variations</defName>
         <label>Holotape File: Infantry Variations</label>
-        <description>Create specialized uniforms and equipment for Army units, including winter warfare, engineers, and medics, tailored to the diverse needs of the U.S. military.</description>
+        <description>Winter gear and specialist kit for Army engineers, medics and cold weather units.</description>
         <baseCost>1000</baseCost>
         <prerequisites>
             <li>FCP_Research_USA_Standard_Infantry_Gear</li>
@@ -63,7 +63,7 @@
     <ResearchProjectDef ParentName="FCP_Pre_War_Military_Research_Base">
         <defName>FCP_Research_USA_Marine_Corps_Equipment</defName>
         <label>Holotape File: Marine Corps Equipment</label>
-        <description>Create specialized uniforms and equipment for Marine Corps units, ensuring they are prepared for amphibious and expeditionary warfare.</description>
+        <description>Marine Corps armor, wetsuits and diving gear for amphibious landings.</description>
         <baseCost>1000</baseCost>
         <prerequisites>
             <li>FCP_Research_USA_Standard_Infantry_Gear</li>
@@ -77,7 +77,7 @@
     <ResearchProjectDef ParentName="FCP_Pre_War_Military_Research_Base">
         <defName>FCP_Research_USA_Mechanized_Infantry_Corps</defName>
         <label>Holotape File: Mechanized Infantry Regiment</label>
-        <description>Modernize the U.S. Army with mechanized divisions, integrating power armor to enhance mobility and battlefield dominance.</description>
+        <description>Army paint schemes and fittings for T-51 and T-60 power armor, as issued to the mechanized divisions.</description>
         <baseCost>1000</baseCost>
         <prerequisites>
             <li>FCP_Research_Power_Armor_Training</li>

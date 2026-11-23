@@ -15,7 +15,7 @@
 
     <ThingDef ParentName="FCP_Apparel_Combat_Armor_Base">
         <defName>FCP_Apparel_USA_Army_Combat_Armor</defName>
-        <description>The standard-issue US Army Combat Armor of 2077, featuring advanced composite plating and modular design. Widely deployed across conflict zones, it offers robust protection against ballistic and energy threats while maintaining mobility. Integrated with environmental seals and tactical interfaces, this armor represents the pinnacle of military technology in the United States.</description>
+        <description>Standard US Army combat armor, 2077 pattern. Composite plates over a padded undersuit, good against bullets and lasers alike, and light enough to march in all day.</description>
         <label>US Army Combat Armor</label>
         <recipeMaker>
             <researchPrerequisite>FCP_Research_USA_Standard_Infantry_Gear</researchPrerequisite>
@@ -44,6 +44,13 @@
         <tradeTags>
             <li>FCP_Trade_Tag_USA_Apparel</li>
         </tradeTags>
+        <modExtensions>
+            <li Class="FCP.Factions.RecipeExtension_FactionGoodwillCheck">
+                <requireFaction>FCP_Faction_USA</requireFaction>
+                <minimumGoodwill>65</minimumGoodwill>
+                <uncraftableIfFactionDefeated>true</uncraftableIfFactionDefeated>
+            </li>
+        </modExtensions>
     </ThingDef>
 
     <!--_ Winterized _-->
@@ -52,7 +59,7 @@
 
     <ThingDef ParentName="FCP_Apparel_Combat_Armor_Base">
         <defName>FCP_Apparel_USA_Winterized_Army_Combat_Armor</defName>
-        <description>The winterized variant of the US Army Combat Armor of 2077, featuring advanced composite plating, modular design, and enhanced insulation for extreme cold. Outfitted with weatherproof materials and environmental seals, it offers robust protection against ballistic and energy threats while ensuring soldier mobility and warmth in harsh winter conditions.</description>
+        <description>The same composite plates as the standard Army combat armor, painted white and fitted over a quilted, insulated undersuit. Issued to units on the Alaskan front.</description>
         <label>Winterized US Army Combat Armor</label>
         <recipeMaker>
             <researchPrerequisite>FCP_Research_USA_Infantry_Variations</researchPrerequisite>
@@ -91,6 +98,13 @@
         <tradeTags>
             <li>FCP_Trade_Tag_USA_Apparel</li>
         </tradeTags>
+        <modExtensions>
+            <li Class="FCP.Factions.RecipeExtension_FactionGoodwillCheck">
+                <requireFaction>FCP_Faction_USA</requireFaction>
+                <minimumGoodwill>65</minimumGoodwill>
+                <uncraftableIfFactionDefeated>true</uncraftableIfFactionDefeated>
+            </li>
+        </modExtensions>
     </ThingDef>
 
     <!--__ US Marine Armor __-->
@@ -170,7 +184,7 @@
 
     <ThingDef ParentName="ApparelBase">
         <defName>FCP_Apparel_USA_Marine_Wetsuit</defName>
-        <description>A specialized wetsuit worn by United States Marine Corps divers and amphibious assault teams. Made from advanced neoprene composite, it provides thermal insulation and environmental protection while maintaining flexibility for underwater operations. Designed to be worn under marine armor during amphibious missions.</description>
+        <description>A neoprene wetsuit worn by Marine divers and assault teams. It keeps the cold water out and fits under Marine armor for beach landings.</description>
         <label>US Marine Wetsuit</label>
         <smeltable>false</smeltable>
         <thingCategories>
@@ -227,7 +241,7 @@
 
     <ThingDef ParentName="FCP_Apparel_USA_Marine_Armor_Base">
         <defName>FCP_Apparel_USA_Marine_Light_Armor</defName>
-        <description>A lighter variant of the US Marine Corps armor, sacrificing some protection for improved mobility and reduced weight. Designed for rapid deployment scenarios and extended field operations where agility is paramount. Still provides substantial ballistic protection while allowing marines to operate with greater speed and endurance.</description>
+        <description>A stripped down version of the Marine armor. Fewer plates and less protection, but a Marine can actually run in it.</description>
         <label>US Marine Light Armor</label>
         <graphicData>
             <texPath>Things/Apparel/US_Light_Marine_Vest/FCP_US_Light_Marine_Vest</texPath>
@@ -270,7 +284,7 @@
     <ThingDef ParentName="ApparelMakeableBase">
         <defName>FCP_Apparel_US_Generals_Uniform</defName>
         <label>US General Uniform</label>
-        <description>A distinguished uniform issued to generals of the United States Army, symbolizing command and tradition. Its immaculate condition and ornate details reflect the prestige and authority of America's military leadership.</description>
+        <description>A general's dress uniform, pressed and heavy with ribbons. Nobody fights in it, but everybody salutes it.</description>
         <thingCategories>
             <li>Apparel</li>
         </thingCategories>
@@ -336,6 +350,13 @@
         <tradeTags>
             <li>FCP_Trade_Tag_USA_Apparel</li>
         </tradeTags>
+        <modExtensions>
+            <li Class="FCP.Factions.RecipeExtension_FactionGoodwillCheck">
+                <requireFaction>FCP_Faction_USA</requireFaction>
+                <minimumGoodwill>65</minimumGoodwill>
+                <uncraftableIfFactionDefeated>true</uncraftableIfFactionDefeated>
+            </li>
+        </modExtensions>
     </ThingDef>
 
     <!--_ Winterized _-->
@@ -345,7 +366,7 @@
     <ThingDef ParentName="ApparelMakeableBase">
         <defName>FCP_Apparel_US_Winterized_Generals_Uniform</defName>
         <label>Winterized US General Uniform</label>
-        <description>A winterized uniform issued to generals of the United States Army, symbolizing command and tradition. Enhanced with insulated lining and weatherproof materials, it provides warmth and protection in cold climates while maintaining the prestige and authority of America's military leadership.</description>
+        <description>A general's uniform cut for the Alaskan winter, with a lined greatcoat over the usual ribbons and brass.</description>
         <thingCategories>
             <li>Apparel</li>
         </thingCategories>
@@ -392,8 +413,10 @@
                 <li>Middle</li>
                 <li>Shell</li>
             </layers>
+            <shellRenderedBehindHead>true</shellRenderedBehindHead>
             <tags>
                 <li>FCP_USA_General</li>
+                <li>FCP_USA_Officer</li>
             </tags>
             <defaultOutfitTags>
                 <li>FCP_USA_General</li>
@@ -411,6 +434,13 @@
         <tradeTags>
             <li>FCP_Trade_Tag_USA_Apparel</li>
         </tradeTags>
+        <modExtensions>
+            <li Class="FCP.Factions.RecipeExtension_FactionGoodwillCheck">
+                <requireFaction>FCP_Faction_USA</requireFaction>
+                <minimumGoodwill>65</minimumGoodwill>
+                <uncraftableIfFactionDefeated>true</uncraftableIfFactionDefeated>
+            </li>
+        </modExtensions>
     </ThingDef>
 
     <!--_____ US Civilian Clothing _____-->
@@ -422,7 +452,7 @@
     <ThingDef ParentName="ApparelMakeableBase">
         <defName>FCP_Apparel_USA_Presidents_Suit</defName>
         <label>President's suit</label>
-        <description>An elegant formal suit worn by the President of the United States. Made from the finest materials with exquisite tailoring, it represents the dignity and authority of the highest office in the nation. The suit is both comfortable and imposing, suitable for state functions and diplomatic meetings.</description>
+        <description>A tailored suit fit for the Oval Office. Dark wool, a flag pin on the lapel, and good for state dinners and photo ops.</description>
         <thingCategories>
             <li>ApparelArmor</li>
         </thingCategories>
@@ -491,6 +521,13 @@
         <tradeTags>
             <li>FCP_Trade_Tag_USA_Apparel</li>
         </tradeTags>
+        <modExtensions>
+            <li Class="FCP.Factions.RecipeExtension_FactionGoodwillCheck">
+                <requireFaction>FCP_Faction_USA</requireFaction>
+                <minimumGoodwill>65</minimumGoodwill>
+                <uncraftableIfFactionDefeated>true</uncraftableIfFactionDefeated>
+            </li>
+        </modExtensions>
     </ThingDef>
 
     <!--___ Secret Service ___-->
@@ -502,7 +539,7 @@
     <ThingDef ParentName="FCP_Armor_Machineable_Base">
         <defName>FCP_Apparel_USA_Secret_Service_Underarmor</defName>
         <label>Secret Service Underarmor</label>
-        <description>A specialized tactical underarmor worn by United States Secret Service agents beneath their armor plating. Constructed from advanced ballistic weave and moisture-wicking fibers, it provides a baseline layer of protection and climate control. The carefully designed cut ensures full range of motion while maintaining professional appearance under formal attire when needed.</description>
+        <description>A ballistic weave bodysuit Secret Service agents wear under their armor. It stops small fragments and passes for a dark suit under a jacket.</description>
         <graphicData>
             <texPath>Things/Apparel/US_Secret_Service_Underarmor/FCP_US_Secret_Service_Underarmor</texPath>
             <graphicClass>Graphic_Single</graphicClass>
@@ -550,6 +587,13 @@
         <tradeTags>
             <li>FCP_Trade_Tag_USA_Apparel</li>
         </tradeTags>
+        <modExtensions>
+            <li Class="FCP.Factions.RecipeExtension_FactionGoodwillCheck">
+                <requireFaction>FCP_Faction_USA</requireFaction>
+                <minimumGoodwill>90</minimumGoodwill>
+                <uncraftableIfFactionDefeated>true</uncraftableIfFactionDefeated>
+            </li>
+        </modExtensions>
     </ThingDef>
 
     <!--__ Secret Service Armor __-->
@@ -559,7 +603,7 @@
     <ThingDef ParentName="FCP_Apparel_Combat_Armor_Base">
         <defName>FCP_Apparel_USA_Secret_Service_Armor</defName>
         <label>Secret Service Armor</label>
-        <description>Advanced tactical armor issued to elite United States Secret Service agents tasked with protecting the highest levels of government. Engineered from composite alloys and reinforced plating, this armor provides exceptional ballistic and energy protection without sacrificing mobility. The low-profile design allows agents to blend into formal settings while remaining combat-ready at a moment's notice.</description>
+        <description>Composite body armor for the agents who guard the President. It's cut low and close so it doesn't look like much at a press conference, but it will stop a rifle round.</description>
         <graphicData>
             <texPath>Things/Apparel/US_Secret_Service_Armor/FCP_US_Secret_Service_Armor</texPath>
             <graphicClass>Graphic_Single</graphicClass>
@@ -596,6 +640,13 @@
         <tradeTags>
             <li>FCP_Trade_Tag_USA_Apparel</li>
         </tradeTags>
+        <modExtensions>
+            <li Class="FCP.Factions.RecipeExtension_FactionGoodwillCheck">
+                <requireFaction>FCP_Faction_USA</requireFaction>
+                <minimumGoodwill>90</minimumGoodwill>
+                <uncraftableIfFactionDefeated>true</uncraftableIfFactionDefeated>
+            </li>
+        </modExtensions>
     </ThingDef>
 
     <!--__ T-65 Power Armor __-->
@@ -605,7 +656,7 @@
     <ThingDef ParentName="FCP_Apparel_Power_Armor_Base" MayRequire="Rick.FCP.PowerArmor">
         <defName>FCP_Apparel_USA_T65_Power_Armor</defName>
         <label>T-65 Secret Service Power Armor</label>
-        <description>The pinnacle of pre-war American power armor technology, the T-65 was developed exclusively for elite Secret Service operatives assigned to the most critical national security operations. Incorporating cutting-edge materials science and engineering far beyond standard military issue, this armor provides unmatched protection and strength enhancement. Its distinctive profile is instantly recognizable to those familiar with the inner workings of the United States government.</description>
+        <description>The T-65 was built for the Secret Service and nobody else. It is heavier and better armored than anything the Army fields, and very few were finished before the bombs fell.</description>
         <graphicData>
             <texPath>Things/Apparel/US_T65_Power_Armor/FCP_US_T65_Power_Armor</texPath>
             <graphicClass>Graphic_Single</graphicClass>
@@ -674,7 +725,8 @@
     <ThingDef ParentName="FCP_Apparel_T51_Paintjob_Base" MayRequire="Rick.FCP.PowerArmor">
         <defName>FCP_Apparel_USA_Army_T51_Power_Armor</defName>
         <label>US Army T-51 Power Armor</label>
-        <description>A United States Army variant of the legendary T-51 power armor. Painted in military olive drab and bearing the insignia of the US Armed Forces, this suit represents the standard issue for Army mechanized infantry units. The T-51's titanium composite shell and advanced servos provided unmatched battlefield superiority during the Resource Wars, making its wearers nearly unstoppable forces of pre-war military might.</description>
+        <generateCommonality>1</generateCommonality>
+        <description>T-51 power armor in Army olive drab with US Army markings. Standard issue for the mechanized infantry, and the suit that pushed the Chinese out of Anchorage.</description>
         <graphicData>
             <texPath>Things/Apparel/US_T51_Power_Armor/FCP_T51_US_Army</texPath>
             <graphicClass>Graphic_Single</graphicClass>
@@ -691,12 +743,59 @@
             <wornGraphicPath>Things/Apparel/US_T51_Power_Armor/FCP_T51_US_Army</wornGraphicPath>
             <tags>
                 <li>FCP_USA_Army_Power_Armor</li>
-                <li>FCP_Power_Armor</li>
             </tags>
             <defaultOutfitTags inherit="false">
                 <li>FCP_USA_Army_Power_Armor</li>
             </defaultOutfitTags>
         </apparel>
+        <comps>
+            <li Class="FCP.Core.CompProperties_TemperatureApparelPreference">
+                <avoidBelowTempC>0</avoidBelowTempC>
+            </li>
+        </comps>
+        <tradeTags>
+            <li>FCP_Trade_Tag_USA_Apparel</li>
+            <li>FCP_Power_Armor_Advanced</li>
+        </tradeTags>
+    </ThingDef>
+
+    <!--__ Winterized US Army T-51 Power Armor __-->
+
+    <!-- Winterized US Army T-51 Power Armor -->
+
+    <ThingDef ParentName="FCP_Apparel_T51_Paintjob_Base" MayRequire="Rick.FCP.PowerArmor">
+        <defName>FCP_Apparel_USA_Army_Winterized_T51_Power_Armor</defName>
+        <label>Winterized US Army T-51 Power Armor</label>
+        <generateCommonality>1</generateCommonality>
+        <description>The US Army T-51 refitted for arctic service. Snow camouflage covers the plating, and the servos and seals are packed with extra insulation so the suit keeps moving in deep cold. Mechanized infantry on the Alaskan front wore these through the Anchorage campaign.</description>
+        <graphicData>
+            <texPath>Things/Apparel/US_T51_Winter_Power_Armor/FCP_T51_US_Army_Winter</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+            <drawSize>1</drawSize>
+        </graphicData>
+        <statBases>
+            <Insulation_Cold>6</Insulation_Cold>
+            <MarketValue>4000</MarketValue>
+        </statBases>
+        <equippedStatOffsets>
+            <ShootingAccuracyPawn>0.02</ShootingAccuracyPawn>
+            <AimingDelayFactor>-0.01</AimingDelayFactor>
+        </equippedStatOffsets>
+        <apparel>
+            <wornGraphicPath>Things/Apparel/US_T51_Winter_Power_Armor/FCP_T51_US_Army_Winter</wornGraphicPath>
+            <tags>
+                <li>FCP_USA_Army_Power_Armor</li>
+            </tags>
+            <defaultOutfitTags inherit="false">
+                <li>FCP_USA_Army_Power_Armor</li>
+            </defaultOutfitTags>
+        </apparel>
+        <comps>
+            <li Class="FCP.Core.CompProperties_TemperatureApparelPreference">
+                <forceBelowTempC>0</forceBelowTempC>
+                <avoidAboveTempC>0</avoidAboveTempC>
+            </li>
+        </comps>
         <tradeTags>
             <li>FCP_Trade_Tag_USA_Apparel</li>
             <li>FCP_Power_Armor_Advanced</li>
@@ -710,7 +809,8 @@
     <ThingDef ParentName="FCP_Apparel_T60_Paintjob_Base" MayRequire="Rick.FCP.PowerArmor">
         <defName>FCP_Apparel_USA_Army_T60_Power_Armor</defName>
         <label>US Army T-60 Power Armor</label>
-        <description>The ultimate expression of United States Army power armor technology before the Great War. This T-60 variant bears the proud colors and markings of the US military, issued only to the most elite mechanized infantry divisions. Combining superior protection with advanced environmental systems and intimidating presence, the T-60 represented the cutting edge of American military engineering and the backbone of armored operations during the final days of the old world.</description>
+        <generateCommonality>1</generateCommonality>
+        <description>T-60 power armor in Army colors. It replaced the T-51 in the last months before the war, so only the best mechanized units ever got one.</description>
         <graphicData>
             <texPath>Things/Apparel/US_T60_Power_Armor/FCP_T60_US_Army</texPath>
             <graphicClass>Graphic_Single</graphicClass>
@@ -727,12 +827,59 @@
             <wornGraphicPath>Things/Apparel/US_T60_Power_Armor/FCP_T60_US_Army</wornGraphicPath>
             <tags>
                 <li>FCP_USA_Army_Power_Armor_Elite</li>
-                <li>FCP_Power_Armor</li>
             </tags>
             <defaultOutfitTags inherit="false">
                 <li>FCP_USA_Army_Power_Armor_Elite</li>
             </defaultOutfitTags>
         </apparel>
+        <comps>
+            <li Class="FCP.Core.CompProperties_TemperatureApparelPreference">
+                <avoidBelowTempC>0</avoidBelowTempC>
+            </li>
+        </comps>
+        <tradeTags>
+            <li>FCP_Trade_Tag_USA_Apparel</li>
+            <li>FCP_Power_Armor_Advanced</li>
+        </tradeTags>
+    </ThingDef>
+
+    <!--__ Winterized US Army T-60 Power Armor __-->
+
+    <!-- Winterized US Army T-60 Power Armor -->
+
+    <ThingDef ParentName="FCP_Apparel_T60_Paintjob_Base" MayRequire="Rick.FCP.PowerArmor">
+        <defName>FCP_Apparel_USA_Army_Winterized_T60_Power_Armor</defName>
+        <label>Winterized US Army T-60 Power Armor</label>
+        <generateCommonality>1</generateCommonality>
+        <description>A cold weather refit of the US Army T-60. White and grey camouflage hides the suit against snow, and heated joints keep the hydraulics from seizing in arctic conditions. Issued to elite mechanized units fighting in the far north.</description>
+        <graphicData>
+            <texPath>Things/Apparel/US_T60_Winter_Power_Armor/FCP_T60_US_Army_Winter</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+            <drawSize>1</drawSize>
+        </graphicData>
+        <statBases>
+            <Insulation_Cold>6</Insulation_Cold>
+            <MarketValue>4400</MarketValue>
+        </statBases>
+        <equippedStatOffsets>
+            <ShootingAccuracyPawn>0.03</ShootingAccuracyPawn>
+            <AimingDelayFactor>-0.02</AimingDelayFactor>
+        </equippedStatOffsets>
+        <apparel>
+            <wornGraphicPath>Things/Apparel/US_T60_Winter_Power_Armor/FCP_T60_US_Army_Winter</wornGraphicPath>
+            <tags>
+                <li>FCP_USA_Army_Power_Armor_Elite</li>
+            </tags>
+            <defaultOutfitTags inherit="false">
+                <li>FCP_USA_Army_Power_Armor_Elite</li>
+            </defaultOutfitTags>
+        </apparel>
+        <comps>
+            <li Class="FCP.Core.CompProperties_TemperatureApparelPreference">
+                <forceBelowTempC>0</forceBelowTempC>
+                <avoidAboveTempC>0</avoidAboveTempC>
+            </li>
+        </comps>
         <tradeTags>
             <li>FCP_Trade_Tag_USA_Apparel</li>
             <li>FCP_Power_Armor_Advanced</li>

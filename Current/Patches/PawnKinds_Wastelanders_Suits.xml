@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+
+    <Operation Class="PatchOperationFindMod">
+        <mods>
+            <li>FCP - Wastelanders</li>
+        </mods>
+        <match Class="PatchOperationSequence">
+            <operations>
+            <li Class="PatchOperationReplace">
+                <xpath>Defs/PawnKindDef[defName="FCP_Pawnkind_USA_Secretary_Eckhart"]/apparelRequired</xpath>
+                <value>
+                    <apparelRequired>
+                        <li>FCP_Apparel_Business_Pre_War</li>
+                    </apparelRequired>
+                </value>
+            </li>
+            <li Class="PatchOperationReplace">
+                <xpath>Defs/PawnKindDef[defName="FCP_Pawnkind_USA_Senator_Blackwell"]/apparelRequired</xpath>
+                <value>
+                    <apparelRequired>
+                        <li>FCP_Apparel_Business_Pre_War</li>
+                    </apparelRequired>
+                </value>
+            </li>
+            <li Class="PatchOperationReplace">
+                <xpath>Defs/PawnKindDef[defName="FCP_Pawnkind_USA_Jallotsen"]/apparelRequired</xpath>
+                <value>
+                    <apparelRequired>
+                        <li>FCP_Apparel_Business_Pre_War</li>
+                    </apparelRequired>
+                </value>
+            </li>
+            <li Class="PatchOperationReplace">
+                <xpath>Defs/PawnKindDef[defName="FCP_Pawnkind_USA_Tax_Collector"]/apparelRequired</xpath>
+                <value>
+                    <apparelRequired>
+                        <li>FCP_Apparel_Business_Pre_War</li>
+                    </apparelRequired>
+                </value>
+            </li>
+            </operations>
+        </match>
+    </Operation>
+
+</Patch>

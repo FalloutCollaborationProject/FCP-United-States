@@ -8,7 +8,7 @@
     <ScenarioDef ParentName="ScenarioBase">
         <defName>FCP_Scenario_USA_Lost_Squad</defName>
         <label>Infantry Platoon</label>
-        <description>Stranded behind enemy lines after a failed operation, your infantry platoon must rely on teamwork and resourcefulness to survive. Cut off from support and surrounded by hostile forces, you must navigate dangerous territory, manage scarce supplies, and find a way to safety.</description>
+        <description>The operation failed and your platoon is behind enemy lines with no support coming. Dig in, stretch what supplies you have, and hold out.</description>
         <scenario>
             <summary></summary>
             <playerFaction>
@@ -101,7 +101,7 @@
                 <li Class="FCP.Core.ScenPart_TerminalStartDialog">
                     <def>GameStartDialog</def>
                     <title>Sitrep</title>
-                    <text>It is the year [FCP_Year]. Stranded behind enemy lines after a failed operation, your infantry platoon must rely on teamwork and resourcefulness to survive. Cut off from support and surrounded by hostile forces, you must navigate dangerous territory, manage scarce supplies, and find a way to safety.</text>
+                    <text>It is the year [FCP_Year]. The operation failed and your platoon is behind enemy lines with no support coming. Dig in, stretch what supplies you have, and hold out.</text>
                     <closeSound>FCP_Sound_War_Never_Changes</closeSound>
                 </li>
 

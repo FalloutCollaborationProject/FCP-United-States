@@ -8,7 +8,7 @@
     <FactionDef ParentName="FactionBase">
         <defName>FCP_Faction_USA</defName>
         <label>United States of America</label>
-        <description>Founded on ideals of freedom, prosperity, and technological progress, America is a nation of gleaming cities, suburban comfort, and boundless optimism. Beneath the surface, however, growing paranoia, corporate influence, and military escalation shaped daily life. Citizens enjoyed advanced conveniences, colorful pop culture, and patriotic pride, even as the shadow of nuclear war looms ever closer.</description>
+        <description>The United States of 2077: chrome cars, atomic kitchens and a flag on every porch. The war with China has dragged on for a decade, the army runs Alaska, and the corporations run most of what's left. People still believe in tomorrow, mostly because the radio keeps telling them to.</description>
         <royalTitleTags>
             <li>FCP_Title_USA</li>
         </royalTitleTags>
@@ -44,7 +44,7 @@
 
         <fixedIdeo>true</fixedIdeo>
         <ideoName>The American Dream</ideoName>
-        <ideoDescription>The American Dream is the belief that anyone, regardless of their background, can achieve success and prosperity through hard work and determination. It embodies the ideals of freedom, equality, and opportunity that the United States was founded upon.</ideoDescription>
+        <ideoDescription>Anyone can make it in America if they work hard enough. That's the promise, and plenty of people still take it at face value.</ideoDescription>
         <styles>
             <li>FCP_Style_American</li>
             <!--<li MayRequire="Ludeon.RimWorld.Ideology">Morbid</li>-->
@@ -149,6 +149,9 @@
                     <FCP_Pawnkind_USA_Army_Support>5</FCP_Pawnkind_USA_Army_Support>
                     <FCP_Pawnkind_USA_Army_Officer>3</FCP_Pawnkind_USA_Army_Officer>
                     <FCP_Pawnkind_USA_Army_General>1</FCP_Pawnkind_USA_Army_General>
+                    <FCP_Pawnkind_USA_Army_Mechanized_Infantry MayRequire="Rick.FCP.PowerArmor">1</FCP_Pawnkind_USA_Army_Mechanized_Infantry>
+                    <FCP_Pawnkind_USA_Army_T60_Infantry MayRequire="Rick.FCP.PowerArmor">0.5</FCP_Pawnkind_USA_Army_T60_Infantry>
+                    <FCP_Pawnkind_USA_Army_Heavy_Weapons MayRequire="Rick.FCP.ExplosiveWeapons">0.65</FCP_Pawnkind_USA_Army_Heavy_Weapons>
                 </options>
             </li>
 
@@ -161,34 +164,6 @@
                 <options>
                     <FCP_Pawnkind_USA_Marine_Infantry>10</FCP_Pawnkind_USA_Marine_Infantry>
                     <FCP_Pawnkind_USA_Marine_USS_Democracy_Combat_Armor>10</FCP_Pawnkind_USA_Marine_USS_Democracy_Combat_Armor>
-                </options>
-            </li>
-
-            <!-- USA Army T-51 Power Armor Squad -->
-
-            <li>
-                <!-- Normal fights, T-51 Power armor troopers -->
-                <kindDef>Combat</kindDef>
-                <disallowedStrategies>
-                    <li>EmergeFromWater</li>
-                </disallowedStrategies>
-                <options>
-                    <FCP_Pawnkind_USA_Army_Mechanized_Infantry>10</FCP_Pawnkind_USA_Army_Mechanized_Infantry>
-                    <FCP_Pawnkind_USA_Army_Officer>1</FCP_Pawnkind_USA_Army_Officer>
-                </options>
-            </li>
-
-            <!-- USA T-60 Power Armor Squad -->
-
-            <li>
-                <!-- Normal fights, T-60 Power armor troopers -->
-                <kindDef>Combat</kindDef>
-                <disallowedStrategies>
-                    <li>EmergeFromWater</li>
-                </disallowedStrategies>
-                <options>
-                    <FCP_Pawnkind_USA_Army_T60_Infantry>8</FCP_Pawnkind_USA_Army_T60_Infantry>
-                    <FCP_Pawnkind_USA_Army_Mechanized_Infantry>4</FCP_Pawnkind_USA_Army_Mechanized_Infantry>
                 </options>
             </li>
 
@@ -293,6 +268,7 @@
             <li Class="FCP.Currencies.CurrencyReplacement">
                 <currency>FCP_Currency_USA_Pre_War_Dollar</currency>
             </li>
+            <li Class="FCP.Factions.FactionExtension_BaselinerOnly" />
             <!-- Settlement placement -->
             <li Class="FCP.Factions.FactionExtension_SettlementControl">
                 <allowedBiomes>

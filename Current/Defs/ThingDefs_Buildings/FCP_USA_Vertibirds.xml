@@ -24,7 +24,7 @@
     <ThingDef ParentName="BuildingBase">
         <defName>FCP_Shuttle_USA_Vertibird</defName>
         <label>US vertibird</label>
-        <description>Vertibird is a designation for a series of vertical take-off and landing (VTOL) aircraft. These multipurpose tiltrotor aircraft were developed by the United States military and rapidly became a primary gunship and transport aircraft.</description>
+        <description>A tiltrotor gunship that can take off and land straight up. The US military used them to move troops and fire support wherever they were needed.</description>
         <altitudeLayer>Building</altitudeLayer>
         <pathCost>50</pathCost>
         <blockWind>true</blockWind>

@@ -9,8 +9,8 @@
 
     <ThingDef ParentName="BaseHumanMakeableGun">
         <defName>FCP_Gun_USA_Alloy_Steel_Assault_Rifle</defName>
-        <label>Alloy Steel Assault Rifle</label>
-        <description>Built from hardened alloy steel and precision-machined components, this assault rifle delivers consistent, high-velocity fire under harsh conditions. Balanced ergonomics and a tuned gas system keep recoil manageable, making rapid follow-up shots practical even in heavy combat. Favored by hardened units for its durability and ability to punch through field-grade armor.</description>
+        <label>Alloy Steel R91 Assault Rifle</label>
+        <description>The Army's R91 built from alloy steel instead of stamped parts. It holds up to mud and snow and keeps its zero after a long day of firing.</description>
         <graphicData>
             <texPath>Weapons/FCP_Alloy_Steel_Assault_Rifle</texPath>
             <graphicClass>Graphic_Single</graphicClass>
@@ -89,6 +89,13 @@
                 <maxJamChance>0.15</maxJamChance>
             </li>
         </comps>
+        <modExtensions>
+            <li Class="FCP.Factions.RecipeExtension_FactionGoodwillCheck">
+                <requireFaction>FCP_Faction_USA</requireFaction>
+                <minimumGoodwill>70</minimumGoodwill>
+                <uncraftableIfFactionDefeated>true</uncraftableIfFactionDefeated>
+            </li>
+        </modExtensions>
     </ThingDef>
 
     <!--_____ SMG _____-->
@@ -267,7 +274,7 @@
     <ThingDef ParentName="BaseHumanMakeableGun">
         <defName>FCP_Gun_Alloy_Steel_10mm_Pistol</defName>
         <label>Alloy Steel 10mm Pistol</label>
-        <description>Constructed from hardened alloy steel and precision-machined components, this 10mm pistol combines reliability and enhanced stopping power with improved durability and armor penetration compared to field-grade sidearms. Favored by security forces.</description>
+        <description>A 10mm service pistol with an alloy steel frame. Officers carry it, and so does just about every MP in the Army.</description>
         <graphicData>
             <texPath>Weapons/FCP_Alloy_Steel_10mm_Pistol</texPath>
             <graphicClass>Graphic_Single</graphicClass>
@@ -346,6 +353,106 @@
                 <maxJamChance>0.15</maxJamChance>
             </li>
         </comps>
+        <modExtensions>
+            <li Class="FCP.Factions.RecipeExtension_FactionGoodwillCheck">
+                <requireFaction>FCP_Faction_USA</requireFaction>
+                <minimumGoodwill>70</minimumGoodwill>
+                <uncraftableIfFactionDefeated>true</uncraftableIfFactionDefeated>
+            </li>
+        </modExtensions>
+    </ThingDef>
+
+    <!-- Alloy Steel Suppressed 10mm Pistol -->
+
+    <ThingDef ParentName="BaseHumanMakeableGun">
+        <defName>FCP_Gun_Alloy_Steel_Suppressed_10mm_Pistol</defName>
+        <label>Alloy Steel Suppressed 10mm Pistol</label>
+        <description>An alloy steel 10mm pistol fitted with a threaded barrel and a permanent suppressor. The Secret Service carried these on protection details where a gunshot in a crowd would cause more harm than the threat itself.</description>
+        <graphicData>
+            <texPath>Weapons/FCP_Alloy_Steel_Suppressed_10mm_Pistol</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+        </graphicData>
+        <soundInteract>Interact_Autopistol</soundInteract>
+        <recipeMaker>
+            <researchPrerequisites>
+                <li>FCP_Research_USA_Standard_Infantry_Gear</li>
+            </researchPrerequisites>
+            <skillRequirements>
+                <Crafting>6</Crafting>
+            </skillRequirements>
+            <recipeUsers>
+                <li>FCP_Production_Simple_Weapons_Workbench</li>
+            </recipeUsers>
+        </recipeMaker>
+        <thingSetMakerTags>
+            <li>RewardStandardQualitySuper</li>
+        </thingSetMakerTags>
+        <statBases>
+            <WorkToMake>15000</WorkToMake>
+            <Mass>1.0</Mass>
+            <AccuracyTouch>0.90</AccuracyTouch>
+            <AccuracyShort>0.75</AccuracyShort>
+            <AccuracyMedium>0.50</AccuracyMedium>
+            <AccuracyLong>0.20</AccuracyLong>
+            <RangedWeapon_Cooldown>0.7</RangedWeapon_Cooldown>
+        </statBases>
+        <weaponTags>
+            <li>FCP_Weapon_USA_Alloy_Steel_Suppressed_10mm_Pistol</li>
+        </weaponTags>
+        <costList>
+            <Steel>32</Steel>
+            <ComponentIndustrial>2</ComponentIndustrial>
+        </costList>
+        <verbs>
+            <li>
+                <verbClass>Verb_Shoot</verbClass>
+                <hasStandardCommand>true</hasStandardCommand>
+                <defaultProjectile>FCP_Bullet_10mm</defaultProjectile>
+                <warmupTime>0.2</warmupTime>
+                <range>20</range>
+                <burstShotCount>1</burstShotCount>
+                <ticksBetweenBurstShots>0</ticksBetweenBurstShots>
+                <soundCast>FCP_Sound_Shot_Silenced_10mm_Pistol</soundCast>
+                <soundCastTail>GunTail_Light</soundCastTail>
+                <muzzleFlashScale>1</muzzleFlashScale>
+            </li>
+        </verbs>
+        <tools>
+            <li>
+                <label>grip</label>
+                <capacities>
+                    <li>Blunt</li>
+                </capacities>
+                <power>4</power>
+                <cooldownTime>2</cooldownTime>
+            </li>
+            <li>
+                <label>barrel</label>
+                <capacities>
+                    <li>Blunt</li>
+                    <li>Poke</li>
+                </capacities>
+                <power>4</power>
+                <cooldownTime>2</cooldownTime>
+            </li>
+        </tools>
+        <comps>
+            <li Class="FCP.Core.CompProperties_LabelColored">
+                <rarity>Rare</rarity>
+            </li>
+            <li Class="FCP.Core.WeaponCondition.CompProperties_WeaponCondition">
+                <conditionLossPerShot>0.12</conditionLossPerShot>
+                <jamThreshold>30</jamThreshold>
+                <maxJamChance>0.15</maxJamChance>
+            </li>
+        </comps>
+        <modExtensions>
+            <li Class="FCP.Factions.RecipeExtension_FactionGoodwillCheck">
+                <requireFaction>FCP_Faction_USA</requireFaction>
+                <minimumGoodwill>70</minimumGoodwill>
+                <uncraftableIfFactionDefeated>true</uncraftableIfFactionDefeated>
+            </li>
+        </modExtensions>
     </ThingDef>
 
 </Defs>

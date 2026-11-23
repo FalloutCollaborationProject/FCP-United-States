@@ -44,8 +44,11 @@
         <apparelMoney>400~600</apparelMoney>
         <apparelTags>
             <li>FCP_USA_Civilian</li>
-            <li>IndustrialBasic</li>
         </apparelTags>
+        <apparelRequired>
+            <li>Apparel_CollarShirt</li>
+            <li>Apparel_Pants</li>
+        </apparelRequired>
         <initialWillRange>1~3</initialWillRange>
         <initialResistanceRange>10~17</initialResistanceRange>
         <backstoryFiltersOverride>
@@ -73,14 +76,11 @@
         <showInDebugSpawner>false</showInDebugSpawner>
         <combatPower>140</combatPower>
         <itemQuality>Excellent</itemQuality>
-        <apparelMoney>9999</apparelMoney>
+        <apparelMoney>9999999</apparelMoney>
         <apparelAllowHeadgearChance>1</apparelAllowHeadgearChance>
-        <apparelIgnoreSeasons>true</apparelIgnoreSeasons>
-        <apparelRequired>
-            <li MayRequire="Rick.FCP.PowerArmor">FCP_Apparel_Power_Armor_Frame</li>
-            <li MayRequire="Rick.FCP.PowerArmor">FCP_Apparel_USA_Army_T51_Power_Armor</li>
-            <li MayRequire="Rick.FCP.PowerArmor">FCP_Apparel_USA_Army_T51_Power_Armor_Helmet</li>
-        </apparelRequired>
+        <apparelTags>
+            <li>FCP_USA_General</li>
+        </apparelTags>
         <initialWillRange>3~5</initialWillRange>
         <initialResistanceRange>19~30</initialResistanceRange>
         <backstoryFiltersOverride>
@@ -110,8 +110,11 @@
         <apparelMoney>500~800</apparelMoney>
         <apparelTags>
             <li>FCP_USA_Civilian</li>
-            <li>IndustrialBasic</li>
         </apparelTags>
+        <apparelRequired>
+            <li>Apparel_CollarShirt</li>
+            <li>Apparel_Pants</li>
+        </apparelRequired>
         <initialWillRange>1~3</initialWillRange>
         <initialResistanceRange>10~17</initialResistanceRange>
         <backstoryFiltersOverride>
@@ -141,8 +144,11 @@
         <apparelMoney>500~800</apparelMoney>
         <apparelTags>
             <li>FCP_USA_Civilian</li>
-            <li>IndustrialBasic</li>
         </apparelTags>
+        <apparelRequired>
+            <li>Apparel_CollarShirt</li>
+            <li>Apparel_Pants</li>
+        </apparelRequired>
         <initialWillRange>1~3</initialWillRange>
         <initialResistanceRange>10~17</initialResistanceRange>
         <backstoryFiltersOverride>
@@ -168,7 +174,7 @@
         <defName>FCP_Pawnkind_USA_General_Braxton</defName>
         <label>General</label>
         <combatPower>50</combatPower>
-        <apparelMoney>9999</apparelMoney>
+        <apparelMoney>9999999</apparelMoney>
         <apparelTags>
             <li>FCP_USA_General</li>
         </apparelTags>
@@ -197,7 +203,7 @@
         <defName>FCP_Pawnkind_USA_General_Rawlings</defName>
         <label>General</label>
         <combatPower>50</combatPower>
-        <apparelMoney>9999</apparelMoney>
+        <apparelMoney>9999999</apparelMoney>
         <apparelTags>
             <li>FCP_USA_General</li>
         </apparelTags>
@@ -226,7 +232,7 @@
         <defName>FCP_Pawnkind_USA_General_Blackwell</defName>
         <label>General</label>
         <combatPower>50</combatPower>
-        <apparelMoney>9999</apparelMoney>
+        <apparelMoney>9999999</apparelMoney>
         <apparelTags>
             <li>FCP_USA_General</li>
         </apparelTags>
@@ -255,7 +261,7 @@
         <defName>FCP_Pawnkind_USA_General_Baker</defName>
         <label>General</label>
         <combatPower>50</combatPower>
-        <apparelMoney>9999</apparelMoney>
+        <apparelMoney>9999999</apparelMoney>
         <apparelTags>
             <li>FCP_USA_General</li>
         </apparelTags>
@@ -284,7 +290,7 @@
         <defName>FCP_Pawnkind_USA_General_Williams</defName>
         <label>General</label>
         <combatPower>50</combatPower>
-        <apparelMoney>9999</apparelMoney>
+        <apparelMoney>9999999</apparelMoney>
         <apparelTags>
             <li>FCP_USA_General</li>
         </apparelTags>
@@ -313,7 +319,7 @@
         <defName>FCP_Pawnkind_USA_General_Kelly</defName>
         <label>General</label>
         <combatPower>50</combatPower>
-        <apparelMoney>9999</apparelMoney>
+        <apparelMoney>9999999</apparelMoney>
         <apparelTags>
             <li>FCP_USA_General</li>
         </apparelTags>
@@ -342,7 +348,7 @@
         <defName>FCP_Pawnkind_USA_General_McGowan</defName>
         <label>General</label>
         <combatPower>50</combatPower>
-        <apparelMoney>9999</apparelMoney>
+        <apparelMoney>9999999</apparelMoney>
         <apparelTags>
             <li>FCP_USA_General</li>
         </apparelTags>
@@ -371,7 +377,7 @@
         <defName>FCP_Pawnkind_USA_General_Staggs</defName>
         <label>General</label>
         <combatPower>50</combatPower>
-        <apparelMoney>9999</apparelMoney>
+        <apparelMoney>9999999</apparelMoney>
         <apparelTags>
             <li>FCP_USA_General</li>
         </apparelTags>
@@ -400,7 +406,7 @@
         <defName>FCP_Pawnkind_USA_General_Wood</defName>
         <label>General</label>
         <combatPower>50</combatPower>
-        <apparelMoney>9999</apparelMoney>
+        <apparelMoney>9999999</apparelMoney>
         <apparelTags>
             <li>FCP_USA_General</li>
         </apparelTags>
@@ -429,11 +435,7 @@
         <defName>FCP_Pawnkind_USA_Colonel_Santiago</defName>
         <label>Colonel</label>
         <combatPower>50</combatPower>
-        <apparelMoney>9999</apparelMoney>
-        <apparelRequired>
-            <li>FCP_Apparel_US_Generals_Uniform</li>
-            <li>FCP_Apparel_USA_Army_General_Cap</li>
-        </apparelRequired>
+        <apparelMoney>9999999</apparelMoney>
         <apparelTags>
             <li>FCP_USA_Officer</li>
         </apparelTags>
@@ -462,11 +464,7 @@
         <defName>FCP_Pawnkind_USA_Major_Jones</defName>
         <label>Major</label>
         <combatPower>50</combatPower>
-        <apparelMoney>9999</apparelMoney>
-        <apparelRequired>
-            <li>FCP_Apparel_US_Generals_Uniform</li>
-            <li>FCP_Apparel_USA_Army_General_Cap</li>
-        </apparelRequired>
+        <apparelMoney>9999999</apparelMoney>
         <apparelTags>
             <li>FCP_USA_Officer</li>
         </apparelTags>
@@ -495,11 +493,7 @@
         <defName>FCP_Pawnkind_USA_Captain_Maxson</defName>
         <label>Captain</label>
         <combatPower>50</combatPower>
-        <apparelMoney>9999</apparelMoney>
-        <apparelRequired>
-            <li>FCP_Apparel_USA_Army_Combat_Armor</li>
-            <li>FCP_Apparel_USA_Army_Combat_Helmet</li>
-        </apparelRequired>
+        <apparelMoney>9999999</apparelMoney>
         <apparelTags>
             <li>FCP_USA_Army_Armor</li>
         </apparelTags>
@@ -518,7 +512,7 @@
         <pawnGroupDevelopmentStage>Adult</pawnGroupDevelopmentStage>
         <weaponMoney>9999</weaponMoney>
         <weaponTags>
-            <li>FCP_Weapon_USA_Alloy_Steel_Assault_Rifle</li>
+            <li>FCP_Weapon_USA_Alloy_Steel_10mm_Pistol</li>
         </weaponTags>
     </PawnKindDef>
 
@@ -529,11 +523,12 @@
         <defName>FCP_Pawnkind_USA_Engineer</defName>
         <label>US Army Engineer</label>
         <combatPower>25</combatPower>
+        <apparelMoney>9999999</apparelMoney>
+        <apparelTags>
+            <li>FCP_USA_Army_Armor</li>
+        </apparelTags>
         <itemQuality>Poor</itemQuality>
         <gearHealthRange>0.5~1.8</gearHealthRange>
-        <apparelRequired>
-            <li>FCP_Apparel_USA_Army_Combat_Armor</li>
-        </apparelRequired>
         <techHediffsMoney>50~50</techHediffsMoney>
         <techHediffsTags>
             <li>Poor</li>
@@ -645,18 +640,14 @@
         <label>US Quartermaster</label>
         <trader>true</trader>
         <combatPower>65</combatPower>
-        <apparelMoney>9999</apparelMoney>
-        <apparelAllowHeadgearChance>1</apparelAllowHeadgearChance>
-        <apparelRequired>
-            <li>FCP_Apparel_USA_Army_Combat_Armor</li>
-            <li>FCP_Apparel_USA_Army_Combat_Helmet</li>
-        </apparelRequired>
+        <apparelMoney>9999999</apparelMoney>
         <apparelTags>
             <li>FCP_USA_Army_Armor</li>
         </apparelTags>
+        <apparelAllowHeadgearChance>1</apparelAllowHeadgearChance>
         <weaponMoney>9999</weaponMoney>
         <weaponTags>
-            <li>FCP_Weapon_USA_Alloy_Steel_Assault_Rifle</li>
+            <li>FCP_Weapon_USA_Alloy_Steel_10mm_Pistol</li>
         </weaponTags>
         <disallowedTraits>
             <li>Brawler</li>
@@ -729,8 +720,11 @@
         <apparelMoney>400~600</apparelMoney>
         <apparelTags>
             <li>FCP_USA_Civilian</li>
-            <li>IndustrialBasic</li>
         </apparelTags>
+        <apparelRequired>
+            <li>Apparel_CollarShirt</li>
+            <li>Apparel_Pants</li>
+        </apparelRequired>
         <initialWillRange>1~3</initialWillRange>
         <initialResistanceRange>10~17</initialResistanceRange>
         <backstoryFiltersOverride>
@@ -782,7 +776,7 @@
         <combatPower>65</combatPower>
         <itemQuality>Poor</itemQuality>
         <gearHealthRange>0.5~1.8</gearHealthRange>
-        <apparelMoney>9999</apparelMoney>
+        <apparelMoney>9999999</apparelMoney>
         <apparelAllowHeadgearChance>1</apparelAllowHeadgearChance>
         <apparelTags>
             <li>FCP_USA_Army_Armor</li>
@@ -867,6 +861,99 @@
         <pawnGroupDevelopmentStage>Adult</pawnGroupDevelopmentStage>
     </PawnKindDef>
 
+    <!-- US Army Heavy Weapons Specialist -->
+
+    <PawnKindDef ParentName="FCP_USAkindBase" MayRequire="Rick.FCP.ExplosiveWeapons">
+        <defName>FCP_Pawnkind_USA_Army_Heavy_Weapons</defName>
+        <label>US Army Heavy Weapons Specialist</label>
+        <combatPower>130</combatPower>
+        <itemQuality>Poor</itemQuality>
+        <gearHealthRange>0.5~1.8</gearHealthRange>
+        <apparelMoney>9999999</apparelMoney>
+        <apparelAllowHeadgearChance>1</apparelAllowHeadgearChance>
+        <apparelTags>
+            <li>FCP_USA_Army_Armor</li>
+        </apparelTags>
+        <apparelDisallowTags>
+            <li>IndustrialBasic</li>
+            <li>Neolithic</li>
+        </apparelDisallowTags>
+        <apparelIgnoreSeasons>true</apparelIgnoreSeasons>
+        <weaponMoney>9999</weaponMoney>
+        <weaponTags>
+            <li>FCP_Fatman</li>
+        </weaponTags>
+        <disallowedTraits>
+            <li>Brawler</li>
+        </disallowedTraits>
+        <requiredWorkTags>
+            <li>Violent</li>
+        </requiredWorkTags>
+        <techHediffsMoney>50~50</techHediffsMoney>
+        <techHediffsTags>
+            <li>Poor</li>
+        </techHediffsTags>
+        <techHediffsChance>0.03</techHediffsChance>
+        <initialWillRange>1~3</initialWillRange>
+        <initialResistanceRange>15~24</initialResistanceRange>
+        <backstoryFiltersOverride>
+            <li>
+                <categoriesChildhood>
+                    <li>FCP_Backstory_USA_Child</li>
+                </categoriesChildhood>
+                <categoriesAdulthood>
+                    <li>FCP_Backstory_USA_Army_Infantry</li>
+                </categoriesAdulthood>
+            </li>
+        </backstoryFiltersOverride>
+        <inventoryOptions>
+            <skipChance>0.65</skipChance>
+            <subOptionsChooseOne>
+                <li>
+                    <thingDef>FCP_Currency_USA_Pre_War_Dollar</thingDef>
+                    <countRange>20~70</countRange>
+                </li>
+                <li>
+                    <thingDef>FCP_Currency_Caps</thingDef>
+                    <countRange>15~40</countRange>
+                </li>
+                <li>
+                    <thingDef>MealSurvivalPack</thingDef>
+                    <countRange>2~3</countRange>
+                </li>
+                <li>
+                    <thingDef>MedicineIndustrial</thingDef>
+                    <countRange>1~2</countRange>
+                </li>
+                <li MayRequire="Rick.FCP.Chems">
+                    <thingDef>FCP_Chem_Stimpak</thingDef>
+                    <countRange>2~3</countRange>
+                </li>
+                <li MayRequire="Rick.FCP.Chems">
+                    <thingDef>FCP_Chem_MedX</thingDef>
+                    <countRange>1~2</countRange>
+                </li>
+                <li MayRequire="Rick.FCP.PreWarFood">
+                    <thingDef>FCP_Food_Cram</thingDef>
+                    <countRange>2~5</countRange>
+                </li>
+                <li MayRequire="Rick.FCP.PreWarFood">
+                    <thingDef>FCP_Food_Sugar_Bombs</thingDef>
+                    <countRange>1~3</countRange>
+                </li>
+                <li MayRequire="Rick.FCP.PreWarFood">
+                    <thingDef>FCP_Food_Fancy_Lad_Snack_Cakes</thingDef>
+                    <countRange>1~3</countRange>
+                </li>
+                <li MayRequire="Rick.FCP.NukaCola">
+                    <thingDef>FCP_Nuka_Cola</thingDef>
+                    <countRange>1~2</countRange>
+                </li>
+            </subOptionsChooseOne>
+        </inventoryOptions>
+        <pawnGroupDevelopmentStage>Adult</pawnGroupDevelopmentStage>
+    </PawnKindDef>
+
 
     <!-- US Army Support -->
     
@@ -876,13 +963,13 @@
         <combatPower>65</combatPower>
         <itemQuality>Poor</itemQuality>
         <gearHealthRange>0.5~1.8</gearHealthRange>
-        <apparelMoney>9999</apparelMoney>
+        <apparelMoney>9999999</apparelMoney>
         <apparelAllowHeadgearChance>1</apparelAllowHeadgearChance>
         <apparelRequired>
             <li MayRequire="Rick.FCP.Wastelanders">FCP_Apparel_Army_Uniform</li>
         </apparelRequired>
         <apparelTags>
-            <li>IndustrialBasic</li>
+            <li>FCP_USA_Army_Armor</li>
         </apparelTags>
         <weaponMoney>9999</weaponMoney>
         <weaponTags>
@@ -961,26 +1048,27 @@
 
     <!-- US Army Mechanized Infantry -->
     
-    <PawnKindDef ParentName="FCP_USAkindBase">
+    <PawnKindDef ParentName="FCP_USAkindBase" MayRequire="Rick.FCP.PowerArmor">
         <defName>FCP_Pawnkind_USA_Army_Mechanized_Infantry</defName>
         <label>US Army Mechanized Infantry</label>
         <combatPower>90</combatPower>
         <gearHealthRange>0.5~1.8</gearHealthRange>
-        <apparelMoney>9999</apparelMoney>
+        <apparelMoney>9999999</apparelMoney>
         <apparelAllowHeadgearChance>1</apparelAllowHeadgearChance>
-        <apparelRequired>
-            <li MayRequire="Rick.FCP.PowerArmor">FCP_Apparel_Power_Armor_Frame</li>
-            <li MayRequire="Rick.FCP.PowerArmor">FCP_Apparel_USA_Army_T51_Power_Armor</li>
-            <li MayRequire="Rick.FCP.PowerArmor">FCP_Apparel_USA_Army_T51_Power_Armor_Helmet</li>
-        </apparelRequired>
         <apparelTags>
-            <li>FCP_USA_Army_Armor</li>
+            <li>FCP_USA_Army_Power_Armor</li>
         </apparelTags>
+        <apparelIgnoreSeasons>true</apparelIgnoreSeasons>
+        <apparelRequired>
+            <li>FCP_Apparel_Power_Armor_Frame</li>
+        </apparelRequired>
         <weaponMoney>9999</weaponMoney>
         <weaponTags>
             <li>FCP_Weapon_USA_Alloy_Steel_Assault_Rifle</li>
-            <li MayRequire="Rick.FCP.BallisticWeapons">FCP_Heavy_Weapon</li>
         </weaponTags>
+        <forcedTraits>
+            <li>FCP_Trait_Power_Armor_Trained</li>
+        </forcedTraits>
         <disallowedTraits>
             <li>Brawler</li>
         </disallowedTraits>
@@ -1054,26 +1142,27 @@
 
     <!-- US Army T-60 Infantry -->
     
-    <PawnKindDef ParentName="FCP_USAkindBase">
+    <PawnKindDef ParentName="FCP_USAkindBase" MayRequire="Rick.FCP.PowerArmor">
         <defName>FCP_Pawnkind_USA_Army_T60_Infantry</defName>
         <label>US Army T-60 Infantry</label>
         <combatPower>110</combatPower>
         <gearHealthRange>0.5~1.8</gearHealthRange>
-        <apparelMoney>9999</apparelMoney>
+        <apparelMoney>9999999</apparelMoney>
         <apparelAllowHeadgearChance>1</apparelAllowHeadgearChance>
-        <apparelRequired>
-            <li MayRequire="Rick.FCP.PowerArmor">FCP_Apparel_Power_Armor_Frame</li>
-            <li MayRequire="Rick.FCP.PowerArmor">FCP_Apparel_USA_Army_T60_Power_Armor</li>
-            <li MayRequire="Rick.FCP.PowerArmor">FCP_Apparel_USA_Army_T60_Power_Armor_Helmet</li>
-        </apparelRequired>
         <apparelTags>
-            <li>FCP_USA_Army_Armor</li>
+            <li>FCP_USA_Army_Power_Armor_Elite</li>
         </apparelTags>
+        <apparelIgnoreSeasons>true</apparelIgnoreSeasons>
+        <apparelRequired>
+            <li>FCP_Apparel_Power_Armor_Frame</li>
+        </apparelRequired>
         <weaponMoney>9999</weaponMoney>
         <weaponTags>
             <li>FCP_Weapon_USA_Alloy_Steel_Assault_Rifle</li>
-            <li MayRequire="Rick.FCP.BallisticWeapons">FCP_Heavy_Weapon</li>
         </weaponTags>
+        <forcedTraits>
+            <li>FCP_Trait_Power_Armor_Trained</li>
+        </forcedTraits>
         <disallowedTraits>
             <li>Brawler</li>
         </disallowedTraits>
@@ -1153,17 +1242,17 @@
         <combatPower>75</combatPower>
         <itemQuality>Poor</itemQuality>
         <gearHealthRange>0.5~1.8</gearHealthRange>
-        <apparelMoney>9999</apparelMoney>
+        <apparelMoney>9999999</apparelMoney>
         <apparelAllowHeadgearChance>1</apparelAllowHeadgearChance>
         <apparelRequired>
             <li MayRequire="Rick.FCP.Wastelanders">FCP_Apparel_Army_Uniform</li>
         </apparelRequired>
         <apparelTags>
-            <li>IndustrialBasic</li>
+            <li>FCP_USA_Army_Armor</li>
         </apparelTags>
         <weaponMoney>9999</weaponMoney>
         <weaponTags>
-            <li>FCP_Weapon_USA_Alloy_Steel_Assault_Rifle</li>
+            <li>FCP_Weapon_USA_Alloy_Steel_10mm_Pistol</li>
         </weaponTags>
         <disallowedTraits>
             <li>Brawler</li>
@@ -1199,15 +1288,11 @@
         <label>US Army Officer</label>
         <combatPower>95</combatPower>
         <gearHealthRange>0.5~1.8</gearHealthRange>
-        <apparelMoney>9999</apparelMoney>
-        <apparelAllowHeadgearChance>1</apparelAllowHeadgearChance>
-        <apparelRequired>
-            <li>FCP_Apparel_US_Generals_Uniform</li>
-            <li>FCP_Apparel_USA_Army_General_Cap</li>
-        </apparelRequired>
+        <apparelMoney>9999999</apparelMoney>
         <apparelTags>
             <li>FCP_USA_Officer</li>
         </apparelTags>
+        <apparelAllowHeadgearChance>1</apparelAllowHeadgearChance>
         <weaponMoney>9999</weaponMoney>
         <weaponTags>
             <li>FCP_Weapon_USA_Alloy_Steel_10mm_Pistol</li>
@@ -1289,7 +1374,7 @@
         <defName>FCP_Pawnkind_USA_Army_General</defName>
         <label>US Army General</label>
         <combatPower>90</combatPower>
-        <apparelMoney>9999</apparelMoney>
+        <apparelMoney>9999999</apparelMoney>
         <factionLeader>true</factionLeader>
         <apparelTags>
             <li>FCP_USA_General</li>
@@ -1465,8 +1550,7 @@
         <apparelIgnoreSeasons>true</apparelIgnoreSeasons>
         <weaponMoney>9999</weaponMoney>
         <weaponTags>
-            <li>FCP_Weapon_USA_Alloy_Steel_Assault_Rifle</li>
-            <li>FCP_Weapon_USA_Alloy_Steel_10mm_Pistol</li>
+            <li>FCP_Weapon_USA_Alloy_Steel_Suppressed_10mm_Pistol</li>
         </weaponTags>
         <disallowedTraits>
             <li>Brawler</li>
@@ -1549,8 +1633,10 @@
         <weaponMoney>9999</weaponMoney>
         <weaponTags>
             <li>FCP_Weapon_USA_Alloy_Steel_Assault_Rifle</li>
-            <li MayRequire="Rick.FCP.BallisticWeapons">FCP_Heavy_Weapon</li>
         </weaponTags>
+        <forcedTraits>
+            <li>FCP_Trait_Power_Armor_Trained</li>
+        </forcedTraits>
         <disallowedTraits>
             <li>Brawler</li>
         </disallowedTraits>

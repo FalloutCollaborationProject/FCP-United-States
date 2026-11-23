@@ -52,7 +52,7 @@
     <PreceptDef ParentName="PreceptRoleMultiBase">
         <defName>FCP_IdeoRole_Governor</defName>
         <label>U.S. Governor</label>
-        <description>The Governor is the elected leader of the colony, embodying the ideals of prosperity, freedom, and progress. Responsible for guiding citizens, upholding American values, and ensuring a brighter future for all.</description>
+        <description>The elected head of the colony. The Governor settles disputes, signs off on big decisions and gives the speeches on the Fourth of July.</description>
         <iconPath>World_Icon/United_States_Icon/FCP_United_States_World_Icon</iconPath>
         <roleRequirements>
             <li Class="RoleRequirement_MinSkillAny">
