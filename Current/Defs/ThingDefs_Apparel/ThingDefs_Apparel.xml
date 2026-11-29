@@ -725,7 +725,7 @@
     <ThingDef ParentName="FCP_Apparel_T51_Paintjob_Base" MayRequire="Rick.FCP.PowerArmor">
         <defName>FCP_Apparel_USA_Army_T51_Power_Armor</defName>
         <label>US Army T-51 Power Armor</label>
-        <generateCommonality>1</generateCommonality>
+        <generateCommonality>0.001</generateCommonality>
         <description>T-51 power armor in Army olive drab with US Army markings. Standard issue for the mechanized infantry, and the suit that pushed the Chinese out of Anchorage.</description>
         <graphicData>
             <texPath>Things/Apparel/US_T51_Power_Armor/FCP_T51_US_Army</texPath>
@@ -766,7 +766,7 @@
     <ThingDef ParentName="FCP_Apparel_T51_Paintjob_Base" MayRequire="Rick.FCP.PowerArmor">
         <defName>FCP_Apparel_USA_Army_Winterized_T51_Power_Armor</defName>
         <label>Winterized US Army T-51 Power Armor</label>
-        <generateCommonality>1</generateCommonality>
+        <generateCommonality>0.001</generateCommonality>
         <description>The US Army T-51 refitted for arctic service. Snow camouflage covers the plating, and the servos and seals are packed with extra insulation so the suit keeps moving in deep cold. Mechanized infantry on the Alaskan front wore these through the Anchorage campaign.</description>
         <graphicData>
             <texPath>Things/Apparel/US_T51_Winter_Power_Armor/FCP_T51_US_Army_Winter</texPath>
@@ -809,7 +809,7 @@
     <ThingDef ParentName="FCP_Apparel_T60_Paintjob_Base" MayRequire="Rick.FCP.PowerArmor">
         <defName>FCP_Apparel_USA_Army_T60_Power_Armor</defName>
         <label>US Army T-60 Power Armor</label>
-        <generateCommonality>1</generateCommonality>
+        <generateCommonality>0.001</generateCommonality>
         <description>T-60 power armor in Army colors. It replaced the T-51 in the last months before the war, so only the best mechanized units ever got one.</description>
         <graphicData>
             <texPath>Things/Apparel/US_T60_Power_Armor/FCP_T60_US_Army</texPath>
@@ -850,7 +850,7 @@
     <ThingDef ParentName="FCP_Apparel_T60_Paintjob_Base" MayRequire="Rick.FCP.PowerArmor">
         <defName>FCP_Apparel_USA_Army_Winterized_T60_Power_Armor</defName>
         <label>Winterized US Army T-60 Power Armor</label>
-        <generateCommonality>1</generateCommonality>
+        <generateCommonality>0.001</generateCommonality>
         <description>A cold weather refit of the US Army T-60. White and grey camouflage hides the suit against snow, and heated joints keep the hydraulics from seizing in arctic conditions. Issued to elite mechanized units fighting in the far north.</description>
         <graphicData>
             <texPath>Things/Apparel/US_T60_Winter_Power_Armor/FCP_T60_US_Army_Winter</texPath>

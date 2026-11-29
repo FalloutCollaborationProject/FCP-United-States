@@ -1061,6 +1061,8 @@
         <apparelIgnoreSeasons>true</apparelIgnoreSeasons>
         <apparelRequired>
             <li>FCP_Apparel_Power_Armor_Frame</li>
+            <li>FCP_Apparel_USA_Army_T51_Power_Armor</li>
+            <li>FCP_Apparel_USA_Army_T51_Power_Armor_Helmet</li>
         </apparelRequired>
         <weaponMoney>9999</weaponMoney>
         <weaponTags>
@@ -1155,6 +1157,8 @@
         <apparelIgnoreSeasons>true</apparelIgnoreSeasons>
         <apparelRequired>
             <li>FCP_Apparel_Power_Armor_Frame</li>
+            <li>FCP_Apparel_USA_Army_T60_Power_Armor</li>
+            <li>FCP_Apparel_USA_Army_T60_Power_Armor_Helmet</li>
         </apparelRequired>
         <weaponMoney>9999</weaponMoney>
         <weaponTags>

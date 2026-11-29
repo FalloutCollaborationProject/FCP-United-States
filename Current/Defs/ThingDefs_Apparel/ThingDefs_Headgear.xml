@@ -423,7 +423,7 @@
     <ThingDef ParentName="FCP_Apparel_T51_Helmet_Paintjob_Base" MayRequire="Rick.FCP.PowerArmor">
         <defName>FCP_Apparel_USA_Army_T51_Power_Armor_Helmet</defName>
         <label>US Army T-51 Power Armor Helmet</label>
-        <generateCommonality>1</generateCommonality>
+        <generateCommonality>0.001</generateCommonality>
         <description>A T-51 power armor helmet in Army olive drab.</description>
         <graphicData>
             <texPath>Things/Apparel/US_T51_Power_Armor/FCP_T51_US_Army_Helmet</texPath>
@@ -455,7 +455,7 @@
     <ThingDef ParentName="FCP_Apparel_T51_Helmet_Paintjob_Base" MayRequire="Rick.FCP.PowerArmor">
         <defName>FCP_Apparel_USA_Army_Winterized_T51_Power_Armor_Helmet</defName>
         <label>Winterized US Army T-51 Power Armor Helmet</label>
-        <generateCommonality>1</generateCommonality>
+        <generateCommonality>0.001</generateCommonality>
         <description>The helmet for the winterized US Army T-51. Painted in snow camouflage, with a heated visor that stays clear of frost.</description>
         <graphicData>
             <texPath>Things/Apparel/US_T51_Winter_Power_Armor/FCP_T51_US_Army_Winter_Helmet</texPath>
@@ -489,7 +489,7 @@
     <ThingDef ParentName="FCP_Apparel_T60_Helmet_Paintjob_Base" MayRequire="Rick.FCP.PowerArmor">
         <defName>FCP_Apparel_USA_Army_T60_Power_Armor_Helmet</defName>
         <label>US Army T-60 Power Armor Helmet</label>
-        <generateCommonality>1</generateCommonality>
+        <generateCommonality>0.001</generateCommonality>
         <description>A T-60 power armor helmet in Army colors, with the newer heads-up display.</description>
         <graphicData>
             <texPath>Things/Apparel/US_T60_Power_Armor/FCP_T60_US_Army_Helmet</texPath>
@@ -521,7 +521,7 @@
     <ThingDef ParentName="FCP_Apparel_T60_Helmet_Paintjob_Base" MayRequire="Rick.FCP.PowerArmor">
         <defName>FCP_Apparel_USA_Army_Winterized_T60_Power_Armor_Helmet</defName>
         <label>Winterized US Army T-60 Power Armor Helmet</label>
-        <generateCommonality>1</generateCommonality>
+        <generateCommonality>0.001</generateCommonality>
         <description>The helmet for the winterized US Army T-60. Snow camouflage and a heated visor keep the wearer hidden and seeing clearly in arctic weather.</description>
         <graphicData>
             <texPath>Things/Apparel/US_T60_Winter_Power_Armor/FCP_T60_US_Army_Winter_Helmet</texPath>

@@ -330,7 +330,7 @@
         </products>
         <researchPrerequisite>FCP_Research_USA_Mechanized_Infantry_Corps</researchPrerequisite>
         <recipeUsers>
-            <li>FCP_Production_Armor_Workbench</li>
+            <li>FCP_Building_PowerArmorStation</li>
         </recipeUsers>
         <modExtensions>
             <li Class="FCP.Factions.RecipeExtension_FactionGoodwillCheck">
@@ -373,7 +373,7 @@
         </products>
         <researchPrerequisite>FCP_Research_USA_Mechanized_Infantry_Corps</researchPrerequisite>
         <recipeUsers>
-            <li>FCP_Production_Armor_Workbench</li>
+            <li>FCP_Building_PowerArmorStation</li>
         </recipeUsers>
         <modExtensions>
             <li Class="FCP.Factions.RecipeExtension_FactionGoodwillCheck">
@@ -416,7 +416,7 @@
         </products>
         <researchPrerequisite>FCP_Research_USA_Mechanized_Infantry_Corps</researchPrerequisite>
         <recipeUsers>
-            <li>FCP_Production_Armor_Workbench</li>
+            <li>FCP_Building_PowerArmorStation</li>
         </recipeUsers>
         <modExtensions>
             <li Class="FCP.Factions.RecipeExtension_FactionGoodwillCheck">
@@ -459,7 +459,7 @@
         </products>
         <researchPrerequisite>FCP_Research_USA_Mechanized_Infantry_Corps</researchPrerequisite>
         <recipeUsers>
-            <li>FCP_Production_Armor_Workbench</li>
+            <li>FCP_Building_PowerArmorStation</li>
         </recipeUsers>
         <modExtensions>
             <li Class="FCP.Factions.RecipeExtension_FactionGoodwillCheck">
@@ -502,7 +502,7 @@
         </products>
         <researchPrerequisite>FCP_Research_USA_Mechanized_Infantry_Corps</researchPrerequisite>
         <recipeUsers>
-            <li>FCP_Production_Armor_Workbench</li>
+            <li>FCP_Building_PowerArmorStation</li>
         </recipeUsers>
         <modExtensions>
             <li Class="FCP.Factions.RecipeExtension_FactionGoodwillCheck">
@@ -545,7 +545,7 @@
         </products>
         <researchPrerequisite>FCP_Research_USA_Mechanized_Infantry_Corps</researchPrerequisite>
         <recipeUsers>
-            <li>FCP_Production_Armor_Workbench</li>
+            <li>FCP_Building_PowerArmorStation</li>
         </recipeUsers>
         <modExtensions>
             <li Class="FCP.Factions.RecipeExtension_FactionGoodwillCheck">
@@ -588,7 +588,7 @@
         </products>
         <researchPrerequisite>FCP_Research_USA_Mechanized_Infantry_Corps</researchPrerequisite>
         <recipeUsers>
-            <li>FCP_Production_Armor_Workbench</li>
+            <li>FCP_Building_PowerArmorStation</li>
         </recipeUsers>
         <modExtensions>
             <li Class="FCP.Factions.RecipeExtension_FactionGoodwillCheck">
@@ -631,7 +631,7 @@
         </products>
         <researchPrerequisite>FCP_Research_USA_Mechanized_Infantry_Corps</researchPrerequisite>
         <recipeUsers>
-            <li>FCP_Production_Armor_Workbench</li>
+            <li>FCP_Building_PowerArmorStation</li>
         </recipeUsers>
         <modExtensions>
             <li Class="FCP.Factions.RecipeExtension_FactionGoodwillCheck">
