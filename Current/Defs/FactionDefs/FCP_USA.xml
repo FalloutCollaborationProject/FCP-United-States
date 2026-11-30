@@ -237,11 +237,14 @@
                 <traders>
                     <FCP_Pawnkind_USA_Tax_Collector>1</FCP_Pawnkind_USA_Tax_Collector>
                 </traders>
+                <!-- Required by PawnGroupKindWorker_Trader; buy-only stock means none actually spawn -->
                 <carriers>
-
+                    <FCP_Animal_Brahmin>1</FCP_Animal_Brahmin>
                 </carriers>
                 <guards>
-
+                    <FCP_Pawnkind_USA_Secret_Service_Agent>10</FCP_Pawnkind_USA_Secret_Service_Agent>
+                    <FCP_Pawnkind_USA_Army_Infantry>5</FCP_Pawnkind_USA_Army_Infantry>
+                    <FCP_Pawnkind_USA_Army_Support>3</FCP_Pawnkind_USA_Army_Support>
                 </guards>
             </li>
 
