@@ -149,6 +149,7 @@
                     <FCP_Pawnkind_USA_Army_Support>5</FCP_Pawnkind_USA_Army_Support>
                     <FCP_Pawnkind_USA_Army_Officer>3</FCP_Pawnkind_USA_Army_Officer>
                     <FCP_Pawnkind_USA_Army_General>1</FCP_Pawnkind_USA_Army_General>
+                    <FCP_Pawnkind_USA_Army_T45_Infantry MayRequire="Rick.FCP.PowerArmor">1</FCP_Pawnkind_USA_Army_T45_Infantry>
                     <FCP_Pawnkind_USA_Army_Mechanized_Infantry MayRequire="Rick.FCP.PowerArmor">1</FCP_Pawnkind_USA_Army_Mechanized_Infantry>
                     <FCP_Pawnkind_USA_Army_T60_Infantry MayRequire="Rick.FCP.PowerArmor">0.5</FCP_Pawnkind_USA_Army_T60_Infantry>
                     <FCP_Pawnkind_USA_Army_Heavy_Weapons MayRequire="Rick.FCP.ExplosiveWeapons">0.65</FCP_Pawnkind_USA_Army_Heavy_Weapons>

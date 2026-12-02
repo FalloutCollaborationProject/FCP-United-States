@@ -21,6 +21,7 @@
             <texPath>Things/Apparel/US_Army_Combat_Armor/FCP_US_Army_Combat_Helmet</texPath>
         </graphicData>
         <recipeMaker>
+            <workSkill>Crafting</workSkill>
             <researchPrerequisite>FCP_Research_USA_Standard_Infantry_Gear</researchPrerequisite>
         </recipeMaker>
         <costList>
@@ -65,6 +66,7 @@
             <texPath>Things/Apparel/US_Army_Winterized_Combat_Armor/FCP_Winterized_Combat_Helmet</texPath>
         </graphicData>
         <recipeMaker>
+            <workSkill>Crafting</workSkill>
             <researchPrerequisite>FCP_Research_USA_Infantry_Variations</researchPrerequisite>
         </recipeMaker>
         <costList>
@@ -224,6 +226,7 @@
         <label>US Army General Cap</label>
         <description>A general's peaked cap with gold braid on the brim.</description>
         <recipeMaker>
+            <workSkill>Crafting</workSkill>
             <researchPrerequisite>FCP_Research_MilitaryUniforms</researchPrerequisite>
         </recipeMaker>
         <graphicData>
@@ -240,9 +243,6 @@
             </tags>
         </apparel>
         <comps>
-            <li Class="FCP.Core.CompProperties_LabelColored">
-                <rarity>Rare</rarity>
-            </li>
             <li Class="FCP.Core.CompProperties_TemperatureApparelPreference">
                 <avoidBelowTempC>0</avoidBelowTempC>
             </li>
@@ -265,6 +265,7 @@
         <label>Winterized US Army General Cap</label>
         <description>A white version of the general's cap for winter dress. It looks the part but does nothing for the cold.</description>
         <recipeMaker>
+            <workSkill>Crafting</workSkill>
             <researchPrerequisite>FCP_Research_MilitaryUniforms</researchPrerequisite>
         </recipeMaker>
         <graphicData>
@@ -281,9 +282,6 @@
             </tags>
         </apparel>
         <comps>
-            <li Class="FCP.Core.CompProperties_LabelColored">
-                <rarity>Rare</rarity>
-            </li>
             <li Class="FCP.Core.CompProperties_TemperatureApparelPreference">
               <forceBelowTempC>0</forceBelowTempC>
               <avoidAboveTempC>0</avoidAboveTempC>
@@ -412,6 +410,142 @@
                     <ComponentIndustrial>0.08</ComponentIndustrial>
                 </repairResourcesPerHP>
                 <repairTimeCostPerHP>75</repairTimeCostPerHP>
+            </li>
+        </comps>
+    </ThingDef>
+
+    <!--__ US Army T-45 Power Armor Helmet __-->
+
+    <!-- US Army T-45 Power Armor Helmet -->
+
+    <ThingDef ParentName="FCP_Apparel_Power_Armor_Helmet_Base" MayRequire="Rick.FCP.PowerArmor">
+        <defName>FCP_Apparel_USA_Army_T45_Power_Armor_Helmet</defName>
+        <label>US Army T-45 Power Armor Helmet</label>
+        <description>A T-45 power armor helmet in Army olive drab.</description>
+        <techLevel>Industrial</techLevel>
+        <graphicData>
+            <texPath>Things/Apparel/US_T45_Power_Armor/FCP_T45_US_Army_Helmet_south</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+        </graphicData>
+        <smeltable>false</smeltable>
+        <statBases>
+            <MaxHitPoints>80</MaxHitPoints>
+            <Mass>0.8</Mass>
+            <MarketValue>900</MarketValue>
+            <ArmorRating_Sharp>2.00</ArmorRating_Sharp>
+            <ArmorRating_Blunt>1.80</ArmorRating_Blunt>
+            <ArmorRating_Heat>1.40</ArmorRating_Heat>
+            <Insulation_Heat>2</Insulation_Heat>
+            <EquipDelay>3</EquipDelay>
+        </statBases>
+        <equippedStatOffsets>
+            <ToxicEnvironmentResistance>0.8</ToxicEnvironmentResistance>
+            <MoveSpeed>-0.5</MoveSpeed>
+            <AimingDelayFactor>-0.01</AimingDelayFactor>
+            <ShootingAccuracyPawn>0.02</ShootingAccuracyPawn>
+        </equippedStatOffsets>
+        <apparel>
+            <bodyPartGroups>
+                <li>UpperHead</li>
+                <li>FullHead</li>
+            </bodyPartGroups>
+            <wornGraphicPath>Things/Apparel/US_T45_Power_Armor/FCP_T45_US_Army_Helmet</wornGraphicPath>
+            <layers>
+                <li>Overhead</li>
+            </layers>
+            <useDeflectMetalEffect>true</useDeflectMetalEffect>
+            <developmentalStageFilter>Adult</developmentalStageFilter>
+            <tags>
+                <li>FCP_USA_Army_Power_Armor_T45</li>
+            </tags>
+        </apparel>
+        <comps>
+            <li Class="FCP.Core.CompProperties_LabelColored">
+                <rarity>Rare</rarity>
+            </li>
+            <li Class="FCP.Core.PowerArmor.CompProperties_ApparelRequirement">
+                <requiredApparels>
+                    <li>FCP_Apparel_Power_Armor_Frame</li>
+                </requiredApparels>
+            </li>
+            <li Class="FCP.Core.CompProperties_TemperatureApparelPreference">
+                <avoidBelowTempC>0</avoidBelowTempC>
+            </li>
+            <li Class="FCP.Core.PowerArmor.CompProperties_RepairableAtStation">
+                <repairResourcesPerHP>
+                    <Steel>2.5</Steel>
+                    <ComponentIndustrial>0.05</ComponentIndustrial>
+                </repairResourcesPerHP>
+                <repairTimeCostPerHP>60</repairTimeCostPerHP>
+            </li>
+        </comps>
+    </ThingDef>
+
+    <!--__ Winterized US Army T-45 Power Armor Helmet __-->
+
+    <!-- Winterized US Army T-45 Power Armor Helmet -->
+
+    <ThingDef ParentName="FCP_Apparel_Power_Armor_Helmet_Base" MayRequire="Rick.FCP.PowerArmor">
+        <defName>FCP_Apparel_USA_Army_Winterized_T45_Power_Armor_Helmet</defName>
+        <label>Winterized US Army T-45 Power Armor Helmet</label>
+        <description>The helmet for the winterized US Army T-45, painted in snow camouflage with a heated visor to keep off the frost.</description>
+        <techLevel>Industrial</techLevel>
+        <graphicData>
+            <texPath>Things/Apparel/US_T45_Winter_Power_Armor/FCP_T45_US_Army_Winter_Helmet_south</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+        </graphicData>
+        <smeltable>false</smeltable>
+        <statBases>
+            <MaxHitPoints>80</MaxHitPoints>
+            <Mass>0.8</Mass>
+            <Insulation_Cold>2</Insulation_Cold>
+            <MarketValue>900</MarketValue>
+            <ArmorRating_Sharp>2.00</ArmorRating_Sharp>
+            <ArmorRating_Blunt>1.80</ArmorRating_Blunt>
+            <ArmorRating_Heat>1.40</ArmorRating_Heat>
+            <Insulation_Heat>2</Insulation_Heat>
+            <EquipDelay>3</EquipDelay>
+        </statBases>
+        <equippedStatOffsets>
+            <ToxicEnvironmentResistance>0.8</ToxicEnvironmentResistance>
+            <MoveSpeed>-0.5</MoveSpeed>
+            <AimingDelayFactor>-0.01</AimingDelayFactor>
+            <ShootingAccuracyPawn>0.02</ShootingAccuracyPawn>
+        </equippedStatOffsets>
+        <apparel>
+            <bodyPartGroups>
+                <li>UpperHead</li>
+                <li>FullHead</li>
+            </bodyPartGroups>
+            <wornGraphicPath>Things/Apparel/US_T45_Winter_Power_Armor/FCP_T45_US_Army_Winter_Helmet</wornGraphicPath>
+            <layers>
+                <li>Overhead</li>
+            </layers>
+            <useDeflectMetalEffect>true</useDeflectMetalEffect>
+            <developmentalStageFilter>Adult</developmentalStageFilter>
+            <tags>
+                <li>FCP_USA_Army_Power_Armor_T45</li>
+            </tags>
+        </apparel>
+        <comps>
+            <li Class="FCP.Core.CompProperties_LabelColored">
+                <rarity>Rare</rarity>
+            </li>
+            <li Class="FCP.Core.PowerArmor.CompProperties_ApparelRequirement">
+                <requiredApparels>
+                    <li>FCP_Apparel_Power_Armor_Frame</li>
+                </requiredApparels>
+            </li>
+            <li Class="FCP.Core.CompProperties_TemperatureApparelPreference">
+                <forceBelowTempC>0</forceBelowTempC>
+                <avoidAboveTempC>0</avoidAboveTempC>
+            </li>
+            <li Class="FCP.Core.PowerArmor.CompProperties_RepairableAtStation">
+                <repairResourcesPerHP>
+                    <Steel>2.5</Steel>
+                    <ComponentIndustrial>0.05</ComponentIndustrial>
+                </repairResourcesPerHP>
+                <repairTimeCostPerHP>60</repairTimeCostPerHP>
             </li>
         </comps>
     </ThingDef>

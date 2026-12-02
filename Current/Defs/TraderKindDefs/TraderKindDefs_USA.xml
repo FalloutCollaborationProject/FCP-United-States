@@ -70,6 +70,32 @@
                 <countRange>0~1</countRange>
             </li>
 
+            <!--__ USA Power Armor __-->
+
+            <!-- T-45 Power Armor -->
+
+            <li Class="StockGenerator_SingleDef" MayRequire="Rick.FCP.PowerArmor">
+                <thingDef>FCP_Apparel_USA_Army_T45_Power_Armor</thingDef>
+                <countRange>0~1</countRange>
+            </li>
+
+            <li Class="StockGenerator_SingleDef" MayRequire="Rick.FCP.PowerArmor">
+                <thingDef>FCP_Apparel_USA_Army_T45_Power_Armor_Helmet</thingDef>
+                <countRange>0~1</countRange>
+            </li>
+
+            <!-- Winterized T-45 Power Armor -->
+
+            <li Class="StockGenerator_SingleDef" MayRequire="Rick.FCP.PowerArmor">
+                <thingDef>FCP_Apparel_USA_Army_Winterized_T45_Power_Armor</thingDef>
+                <countRange>0~1</countRange>
+            </li>
+
+            <li Class="StockGenerator_SingleDef" MayRequire="Rick.FCP.PowerArmor">
+                <thingDef>FCP_Apparel_USA_Army_Winterized_T45_Power_Armor_Helmet</thingDef>
+                <countRange>0~1</countRange>
+            </li>
+
             <!--__ USA Weapons __-->
 
             <!-- Assault Rifle -->

@@ -1046,6 +1046,102 @@
         <pawnGroupDevelopmentStage>Adult</pawnGroupDevelopmentStage>
     </PawnKindDef>
 
+    <!-- US Army T-45 Infantry -->
+    
+    <PawnKindDef ParentName="FCP_USAkindBase" MayRequire="Rick.FCP.PowerArmor">
+        <defName>FCP_Pawnkind_USA_Army_T45_Infantry</defName>
+        <label>US Army T-45 Infantry</label>
+        <combatPower>75</combatPower>
+        <gearHealthRange>0.4~1.4</gearHealthRange>
+        <apparelMoney>9999999</apparelMoney>
+        <apparelAllowHeadgearChance>1</apparelAllowHeadgearChance>
+        <apparelTags>
+            <li>FCP_USA_Army_Power_Armor_T45</li>
+        </apparelTags>
+        <apparelIgnoreSeasons>true</apparelIgnoreSeasons>
+        <apparelRequired>
+            <li>FCP_Apparel_Power_Armor_Frame</li>
+            <li>FCP_Apparel_USA_Army_T45_Power_Armor</li>
+            <li>FCP_Apparel_USA_Army_T45_Power_Armor_Helmet</li>
+        </apparelRequired>
+        <weaponMoney>9999</weaponMoney>
+        <weaponTags>
+            <li>FCP_Weapon_USA_Alloy_Steel_Assault_Rifle</li>
+        </weaponTags>
+        <forcedTraits>
+            <li>FCP_Trait_Power_Armor_Trained</li>
+        </forcedTraits>
+        <disallowedTraits>
+            <li>Brawler</li>
+        </disallowedTraits>
+        <requiredWorkTags>
+            <li>Violent</li>
+        </requiredWorkTags>
+        <techHediffsMoney>50~50</techHediffsMoney>
+        <techHediffsTags>
+            <li>Poor</li>
+        </techHediffsTags>
+        <techHediffsChance>0.03</techHediffsChance>
+        <initialWillRange>1~3</initialWillRange>
+        <initialResistanceRange>17~25</initialResistanceRange>
+        <backstoryFiltersOverride>
+            <li>
+                <categoriesChildhood>
+                    <li>FCP_Backstory_USA_Child</li>
+                </categoriesChildhood>
+                <categoriesAdulthood>
+                    <li>FCP_Backstory_USA_Army_Mechanized_Infantry</li>
+                </categoriesAdulthood>
+            </li>
+        </backstoryFiltersOverride>
+        <inventoryOptions>
+            <skipChance>0.60</skipChance>
+            <subOptionsChooseOne>
+                <li>
+                    <thingDef>FCP_Currency_USA_Pre_War_Dollar</thingDef>
+                    <countRange>25~80</countRange>
+                </li>
+                <li>
+                    <thingDef>FCP_Currency_Caps</thingDef>
+                    <countRange>20~50</countRange>
+                </li>
+                <li>
+                    <thingDef>MealSurvivalPack</thingDef>
+                    <countRange>2~4</countRange>
+                </li>
+                <li>
+                    <thingDef>MedicineIndustrial</thingDef>
+                    <countRange>2~3</countRange>
+                </li>
+                <li MayRequire="Rick.FCP.Chems">
+                    <thingDef>FCP_Chem_Stimpak</thingDef>
+                    <countRange>2~4</countRange>
+                </li>
+                <li MayRequire="Rick.FCP.Chems">
+                    <thingDef>FCP_Chem_MedX</thingDef>
+                    <countRange>1~2</countRange>
+                </li>
+                <li MayRequire="Rick.FCP.PreWarFood">
+                    <thingDef>FCP_Food_Cram</thingDef>
+                    <countRange>2~5</countRange>
+                </li>
+                <li MayRequire="Rick.FCP.PreWarFood">
+                    <thingDef>FCP_Food_Sugar_Bombs</thingDef>
+                    <countRange>1~3</countRange>
+                </li>
+                <li MayRequire="Rick.FCP.PreWarFood">
+                    <thingDef>FCP_Food_Fancy_Lad_Snack_Cakes</thingDef>
+                    <countRange>1~3</countRange>
+                </li>
+                <li MayRequire="Rick.FCP.NukaCola">
+                    <thingDef>FCP_Nuka_Cola</thingDef>
+                    <countRange>1~2</countRange>
+                </li>
+            </subOptionsChooseOne>
+        </inventoryOptions>
+        <pawnGroupDevelopmentStage>Adult</pawnGroupDevelopmentStage>
+    </PawnKindDef>
+
     <!-- US Army Mechanized Infantry -->
     
     <PawnKindDef ParentName="FCP_USAkindBase" MayRequire="Rick.FCP.PowerArmor">

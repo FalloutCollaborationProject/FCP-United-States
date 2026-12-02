@@ -18,6 +18,7 @@
         <description>Standard US Army combat armor, 2077 pattern. Composite plates over a padded undersuit, good against bullets and lasers alike, and light enough to march in all day.</description>
         <label>US Army Combat Armor</label>
         <recipeMaker>
+            <workSkill>Crafting</workSkill>
             <researchPrerequisite>FCP_Research_USA_Standard_Infantry_Gear</researchPrerequisite>
         </recipeMaker>
         <graphicData>
@@ -34,9 +35,6 @@
             </defaultOutfitTags>
         </apparel>
         <comps>
-            <li Class="FCP.Core.CompProperties_LabelColored">
-                <rarity>Rare</rarity>
-            </li>
             <li Class="FCP.Core.CompProperties_TemperatureApparelPreference">
                 <avoidBelowTempC>0</avoidBelowTempC>
             </li>
@@ -62,6 +60,7 @@
         <description>The same composite plates as the standard Army combat armor, painted white and fitted over a quilted, insulated undersuit. Issued to units on the Alaskan front.</description>
         <label>Winterized US Army Combat Armor</label>
         <recipeMaker>
+            <workSkill>Crafting</workSkill>
             <researchPrerequisite>FCP_Research_USA_Infantry_Variations</researchPrerequisite>
         </recipeMaker>
         <statBases>
@@ -87,9 +86,6 @@
             </layers>
         </apparel>
         <comps>
-            <li Class="FCP.Core.CompProperties_LabelColored">
-                <rarity>Rare</rarity>
-            </li>
             <li Class="FCP.Core.CompProperties_TemperatureApparelPreference">
                 <forceBelowTempC>0</forceBelowTempC>
                 <avoidAboveTempC>0</avoidAboveTempC>
@@ -173,11 +169,6 @@
                 <li>FCP_USA_Marine_Armor</li>
             </defaultOutfitTags>
         </apparel>
-        <comps>
-            <li Class="FCP.Core.CompProperties_LabelColored">
-                <rarity>Rare</rarity>
-            </li>
-        </comps>
     </ThingDef>
 
     <!-- US Marine Wetsuit -->
@@ -268,11 +259,6 @@
                 <li>FCP_USA_Marine_Armor</li>
             </defaultOutfitTags>
         </apparel>
-        <comps>
-            <li Class="FCP.Core.CompProperties_LabelColored">
-                <rarity>Rare</rarity>
-            </li>
-        </comps>
     </ThingDef>
 
     <!--__ US General Uniform __-->
@@ -289,6 +275,7 @@
             <li>Apparel</li>
         </thingCategories>
         <recipeMaker>
+            <workSkill>Crafting</workSkill>
             <researchPrerequisite>FCP_Research_MilitaryUniforms</researchPrerequisite>
             <unfinishedThingDef>UnfinishedArmor</unfinishedThingDef>
             <skillRequirements>
@@ -371,6 +358,7 @@
             <li>Apparel</li>
         </thingCategories>
         <recipeMaker>
+            <workSkill>Crafting</workSkill>
             <researchPrerequisite>FCP_Research_MilitaryUniforms</researchPrerequisite>
             <unfinishedThingDef>UnfinishedArmor</unfinishedThingDef>
             <skillRequirements>
@@ -457,6 +445,7 @@
             <li>ApparelArmor</li>
         </thingCategories>
         <recipeMaker>
+            <workSkill>Crafting</workSkill>
             <unfinishedThingDef>UnfinishedApparel</unfinishedThingDef>
             <researchPrerequisite>ComplexClothing</researchPrerequisite>
             <skillRequirements>
@@ -632,11 +621,6 @@
                 <li>FCP_USA_Secret_Service</li>
             </defaultOutfitTags>
         </apparel>
-        <comps>
-            <li Class="FCP.Core.CompProperties_LabelColored">
-                <rarity>Rare</rarity>
-            </li>
-        </comps>
         <tradeTags>
             <li>FCP_Trade_Tag_USA_Apparel</li>
         </tradeTags>
@@ -700,11 +684,6 @@
                 </repairResourcesPerHP>
                 <repairTimeCostPerHP>75</repairTimeCostPerHP>
             </li>
-            <li Class="FCP.Core.PowerArmor.CompProperties_ApparelRequirement">
-                <requiredApparels>
-                    <li>FCP_Apparel_Power_Armor_Frame</li>
-                </requiredApparels>
-            </li>
         </comps>
         <tradeTags>
             <li>FCP_Trade_Tag_USA_Apparel</li>
@@ -716,6 +695,102 @@
                 <displayBodyType>Hulk</displayBodyType>
             </li>
         </modExtensions>
+    </ThingDef>
+
+    <!--__ US Army T-45 Power Armor __-->
+
+    <!-- US Army T-45 Power Armor -->
+
+    <ThingDef ParentName="FCP_Apparel_Power_Armor_Base" MayRequire="Rick.FCP.PowerArmor">
+        <defName>FCP_Apparel_USA_Army_T45_Power_Armor</defName>
+        <label>US Army T-45 Power Armor</label>
+        <description>T-45 power armor in Army olive drab with US Army markings. The first suits ever fielded, rushed to the front in the opening years of the war with China. Later models replaced it, but plenty of units kept theirs running.</description>
+        <graphicData>
+            <texPath>Things/Apparel/US_T45_Power_Armor/FCP_T45_US_Army_Hulk_south</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+        </graphicData>
+        <statBases>
+            <MarketValue>3600</MarketValue>
+            <ArmorRating_Sharp>2.00</ArmorRating_Sharp>
+            <ArmorRating_Blunt>1.80</ArmorRating_Blunt>
+            <ArmorRating_Heat>1.40</ArmorRating_Heat>
+        </statBases>
+        <equippedStatOffsets>
+            <MoveSpeed>0.06</MoveSpeed>
+            <AimingDelayFactor>-0.03</AimingDelayFactor>
+            <ToxicEnvironmentResistance>0.7</ToxicEnvironmentResistance>
+            <SocialImpact>-0.05</SocialImpact>
+        </equippedStatOffsets>
+        <apparel>
+            <wornGraphicPath>Things/Apparel/US_T45_Power_Armor/FCP_T45_US_Army</wornGraphicPath>
+            <tags>
+                <li>FCP_USA_Army_Power_Armor_T45</li>
+            </tags>
+        </apparel>
+        <comps>
+            <li Class="FCP.Core.PowerArmor.CompProperties_RepairableAtStation">
+                <repairResourcesPerHP>
+                    <Plasteel>1.5</Plasteel>
+                    <ComponentIndustrial>0.08</ComponentIndustrial>
+                </repairResourcesPerHP>
+                <repairTimeCostPerHP>60</repairTimeCostPerHP>
+            </li>
+            <li Class="FCP.Core.CompProperties_TemperatureApparelPreference">
+                <avoidBelowTempC>0</avoidBelowTempC>
+            </li>
+        </comps>
+        <tradeTags>
+            <li>FCP_Trade_Tag_USA_Apparel</li>
+        </tradeTags>
+    </ThingDef>
+
+    <!--__ Winterized US Army T-45 Power Armor __-->
+
+    <!-- Winterized US Army T-45 Power Armor -->
+
+    <ThingDef ParentName="FCP_Apparel_Power_Armor_Base" MayRequire="Rick.FCP.PowerArmor">
+        <defName>FCP_Apparel_USA_Army_Winterized_T45_Power_Armor</defName>
+        <label>Winterized US Army T-45 Power Armor</label>
+        <description>The US Army T-45 refitted for arctic service, with snow camouflage over the plating and extra insulation packed around the servos. These suits held the Alaskan line before the T-51 arrived.</description>
+        <graphicData>
+            <texPath>Things/Apparel/US_T45_Winter_Power_Armor/FCP_T45_US_Army_Winter_Hulk_south</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+        </graphicData>
+        <statBases>
+            <Insulation_Cold>6</Insulation_Cold>
+            <MarketValue>3600</MarketValue>
+            <ArmorRating_Sharp>2.00</ArmorRating_Sharp>
+            <ArmorRating_Blunt>1.80</ArmorRating_Blunt>
+            <ArmorRating_Heat>1.40</ArmorRating_Heat>
+        </statBases>
+        <equippedStatOffsets>
+            <MoveSpeed>0.06</MoveSpeed>
+            <AimingDelayFactor>-0.03</AimingDelayFactor>
+            <ToxicEnvironmentResistance>0.7</ToxicEnvironmentResistance>
+            <SocialImpact>-0.05</SocialImpact>
+        </equippedStatOffsets>
+        <apparel>
+            <wornGraphicPath>Things/Apparel/US_T45_Winter_Power_Armor/FCP_T45_US_Army_Winter</wornGraphicPath>
+            <tags>
+                <li>FCP_USA_Army_Power_Armor_T45</li>
+            </tags>
+        </apparel>
+        <comps>
+            <li Class="FCP.Core.PowerArmor.CompProperties_RepairableAtStation">
+                <repairResourcesPerHP>
+                    <Plasteel>1.5</Plasteel>
+                    <ComponentIndustrial>0.08</ComponentIndustrial>
+                </repairResourcesPerHP>
+                <repairTimeCostPerHP>60</repairTimeCostPerHP>
+            </li>
+            <li Class="FCP.Core.CompProperties_TemperatureApparelPreference">
+                <forceBelowTempC>0</forceBelowTempC>
+                <avoidAboveTempC>0</avoidAboveTempC>
+            </li>
+        </comps>
+        <tradeTags>
+            <li>FCP_Trade_Tag_USA_Apparel</li>
+        </tradeTags>
     </ThingDef>
 
     <!--__ US Army T-51 Power Armor __-->

@@ -11,6 +11,7 @@
 
     <QuestScriptDef>
         <defName>FCP_Quest_USA_Pawn_Rescue_Humanlike_Citizen</defName>
+        <label>rescue an American citizen</label>
         <rootSelectionWeight>1.0</rootSelectionWeight>
         <rootMinPoints>50</rootMinPoints>
         <defaultChallengeRating>1</defaultChallengeRating>
@@ -160,6 +161,7 @@
 
     <QuestScriptDef>
         <defName>FCP_Quest_USA_Pawn_Rescue_Humanlike_Soldier</defName>
+        <label>rescue a US soldier</label>
         <rootSelectionWeight>1.0</rootSelectionWeight>
         <rootMinPoints>50</rootMinPoints>
         <defaultChallengeRating>1</defaultChallengeRating>
