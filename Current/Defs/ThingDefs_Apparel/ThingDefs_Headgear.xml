@@ -682,4 +682,36 @@
         </comps>
     </ThingDef>
 
+    <!--__ US Army X-01 Power Armor Helmet __-->
+
+    <!-- US Army X-01 Power Armor Helmet -->
+
+    <ThingDef ParentName="FCP_Apparel_X01_Helmet_Paintjob_Base" MayRequire="Rick.FCP.PowerArmor">
+        <defName>FCP_Apparel_USA_Army_X01_Power_Armor_Helmet</defName>
+        <label>US Army X-01 Power Armor Helmet</label>
+        <generateCommonality>0.001</generateCommonality>
+        <description>The helmet for the Army's prototype X-01, painted to match the suit.</description>
+        <graphicData>
+            <texPath>Things/Apparel/US_X01_Power_Armor/FCP_X01_US_Army_Helmet_south</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+        </graphicData>
+        <statBases>
+            <MarketValue>1500</MarketValue>
+        </statBases>
+        <equippedStatOffsets>
+            <ShootingAccuracyPawn>0.05</ShootingAccuracyPawn>
+        </equippedStatOffsets>
+        <apparel>
+            <wornGraphicPath>Things/Apparel/US_X01_Power_Armor/FCP_X01_US_Army_Helmet</wornGraphicPath>
+            <tags>
+                <li>FCP_USA_Army_Power_Armor_X01</li>
+            </tags>
+        </apparel>
+        <comps>
+            <li Class="FCP.Core.CompProperties_TemperatureApparelPreference">
+                <avoidBelowTempC>0</avoidBelowTempC>
+            </li>
+        </comps>
+    </ThingDef>
+
 </Defs>

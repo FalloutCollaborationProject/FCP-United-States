@@ -961,4 +961,47 @@
         </tradeTags>
     </ThingDef>
 
+    <!--__ US Army X-01 Power Armor __-->
+
+    <!-- US Army X-01 Power Armor -->
+
+    <ThingDef ParentName="FCP_Apparel_X01_Paintjob_Base" MayRequire="Rick.FCP.PowerArmor">
+        <defName>FCP_Apparel_USA_Army_X01_Power_Armor</defName>
+        <label>US Army X-01 Power Armor</label>
+        <generateCommonality>0.001</generateCommonality>
+        <description>A prototype X-01 suit in Army colors. A handful went out for field trials with the mechanized infantry in the last weeks before the war, and the Army never got to order more.</description>
+        <graphicData>
+            <texPath>Things/Apparel/US_X01_Power_Armor/FCP_X01_US_Army_Hulk_south</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+        </graphicData>
+        <statBases>
+            <MarketValue>4800</MarketValue>
+        </statBases>
+        <equippedStatOffsets>
+            <ShootingAccuracyPawn>0.04</ShootingAccuracyPawn>
+            <AimingDelayFactor>-0.02</AimingDelayFactor>
+        </equippedStatOffsets>
+        <apparel>
+            <wornGraphicPath>Things/Apparel/US_X01_Power_Armor/FCP_X01_US_Army</wornGraphicPath>
+            <tags>
+                <li>FCP_USA_Army_Power_Armor_X01</li>
+            </tags>
+            <defaultOutfitTags inherit="false">
+                <li>FCP_USA_Army_Power_Armor_X01</li>
+            </defaultOutfitTags>
+        </apparel>
+        <comps>
+            <li Class="FCP.Core.CompProperties_LabelColored">
+                <rarity>Rare</rarity>
+            </li>
+            <li Class="FCP.Core.CompProperties_TemperatureApparelPreference">
+                <avoidBelowTempC>0</avoidBelowTempC>
+            </li>
+        </comps>
+        <tradeTags>
+            <li>FCP_Trade_Tag_USA_Apparel</li>
+            <li>FCP_Power_Armor_Advanced</li>
+        </tradeTags>
+    </ThingDef>
+
 </Defs>
