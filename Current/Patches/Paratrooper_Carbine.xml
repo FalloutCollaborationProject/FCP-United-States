@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+    <!-- Keep the Army rifle when the assault carbine is unavailable. -->
+    <Operation Class="PatchOperationConditional">
+        <xpath>Defs[PawnKindDef/defName="FCP_Pawnkind_USA_Air_Force_Paratrooper"]/ThingDef[defName="FCP_Gun_Assault_Carbine"]/weaponTags/li[text()="FCP_Assault_Carbine"]</xpath>
+        <match Class="PatchOperationReplace">
+            <xpath>Defs/PawnKindDef[defName="FCP_Pawnkind_USA_Air_Force_Paratrooper"]/weaponTags/li</xpath>
+            <value>
+                <li>FCP_Assault_Carbine</li>
+            </value>
+        </match>
+    </Operation>
+</Patch>
