@@ -53,6 +53,7 @@
         <defName>FCP_IdeoRole_Governor</defName>
         <label>U.S. Governor</label>
         <description>The elected head of the colony. The Governor settles disputes, signs off on big decisions and gives the speeches on the Fourth of July.</description>
+        <nameMaker>FCP_RoleNameMaker_USGovernor</nameMaker>
         <iconPath>World_Icon/United_States_Icon/FCP_United_States_World_Icon</iconPath>
         <roleRequirements>
             <li Class="RoleRequirement_MinSkillAny">
@@ -100,5 +101,14 @@
             </li>
         </roleApparelRequirements>
     </PreceptDef>
+
+    <RulePackDef>
+        <defName>FCP_RoleNameMaker_USGovernor</defName>
+        <rulePack>
+            <rulesStrings>
+                <li>r_roleName->U.S. Governor</li>
+            </rulesStrings>
+        </rulePack>
+    </RulePackDef>
 
 </Defs>
