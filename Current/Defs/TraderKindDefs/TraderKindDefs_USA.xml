@@ -260,8 +260,7 @@
 
             <!-- US Dollars -->
 
-            <li Class="StockGenerator_SingleDef">
-                <thingDef>FCP_Currency_USA_Pre_War_Dollar</thingDef>
+            <li Class="FCP.Currencies.StockGenerator_Currency">
                 <countRange>500~1000</countRange>
             </li>
 
@@ -292,8 +291,7 @@
 
             <!-- US Dollars -->
 
-            <li Class="StockGenerator_SingleDef">
-                <thingDef>FCP_Currency_USA_Pre_War_Dollar</thingDef>
+            <li Class="FCP.Currencies.StockGenerator_Currency">
                 <countRange>750~1200</countRange>
             </li>
 

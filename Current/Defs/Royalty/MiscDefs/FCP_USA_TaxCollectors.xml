@@ -32,12 +32,6 @@
                 <thingDef>FCP_Currency_USA_Pre_War_Dollar</thingDef>
             </li>
         </stockGenerators>
-        <modExtensions>
-            <!-- Just so USA dollars show up -->
-            <li Class="FCP.Currencies.CurrencyReplacement">
-                <currency>WoodLog</currency>
-            </li>
-        </modExtensions>
     </TraderKindDef>
 
 </Defs>
